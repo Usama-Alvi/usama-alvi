@@ -1,0 +1,123 @@
+{
+  "title": "Rising Leaders",
+  "summary": "A school app that keeps parents informed about their child's day.",
+  "category": "Education",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 31,
+  "client": "Rising Leaders",
+  "platform": "Mobile app",
+  "cover": "/projects/rising-leaders/cover.jpg",
+  "banner": "/projects/rising-leaders/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Rising Leaders connects parents with a learning academy.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The dashboard shows activities, the week's attendance and assignments.",
+        "A gallery shares photos from the classroom."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/rising-leaders/cuts.mp4",
+          "poster": "/projects/rising-leaders/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "The school week",
+      "body": [
+        "Home assignments, events and attendance each have a clear list."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/rising-leaders/screen-1.jpg",
+          "alt": "Rising Leaders: The school week",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Staying in touch",
+      "body": [
+        "Announcements, notifications and messages reach parents and faculty in one place."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/rising-leaders/screen-2.jpg",
+          "alt": "Rising Leaders: Staying in touch",
+          "size": "wide",
+          "ratio": 1.6667
+        },
+        {
+          "type": "image",
+          "src": "/projects/rising-leaders/screen-3.jpg",
+          "alt": "Rising Leaders: more screens",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Parent app",
+        "Gallery",
+        "Messaging"
+      ]
+    }
+  ],
+  "problem": "Parents want to know about attendance, homework and events without calling the school.",
+  "solution": "A dashboard for the child's day, with photos, messages and announcements.",
+  "services": [
+    "Parent app",
+    "Gallery",
+    "Messaging"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "screens on the cover"
+    },
+    {
+      "value": "9",
+      "label": "more screens shown"
+    },
+    {
+      "value": "1",
+      "label": "walkthrough video"
+    }
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "App screens",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "The school week",
+      "weeks": 5,
+      "delivers": [
+        "The school week screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Staying in touch",
+      "weeks": 5,
+      "delivers": [
+        "Staying in touch screens",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}

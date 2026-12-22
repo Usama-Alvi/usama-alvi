@@ -1,0 +1,123 @@
+{
+  "title": "Deep Render",
+  "summary": "A camera and gallery app that shows the results of AI image compression.",
+  "category": "AI",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 26,
+  "client": "Deep Render",
+  "platform": "Mobile app",
+  "cover": "/projects/deep-render/cover.jpg",
+  "banner": "/projects/deep-render/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Deep Render lets people compress a photo and compare it with the original.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The start screen offers two ways in, gallery or camera.",
+        "The photo stays full screen so details are easy to inspect."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/deep-render/cuts.mp4",
+          "poster": "/projects/deep-render/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Choosing a photo",
+      "body": [
+        "Users pick from their albums, then set resolution and quality before processing."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/deep-render/screen-1.jpg",
+          "alt": "Deep Render: Choosing a photo",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Comparing results",
+      "body": [
+        "Progress is shown clearly, then the user can switch format, zoom and compare."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/deep-render/screen-2.jpg",
+          "alt": "Deep Render: Comparing results",
+          "size": "wide",
+          "ratio": 1.6667
+        },
+        {
+          "type": "image",
+          "src": "/projects/deep-render/screen-3.jpg",
+          "alt": "Deep Render: more screens",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Camera",
+        "Image compare",
+        "Settings"
+      ]
+    }
+  ],
+  "problem": "Compression quality is hard to explain without seeing it side by side.",
+  "solution": "A compare slider on the user's own photo, with format and quality controls beside it.",
+  "services": [
+    "Camera",
+    "Image compare",
+    "Settings"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "screens on the cover"
+    },
+    {
+      "value": "9",
+      "label": "more screens shown"
+    },
+    {
+      "value": "1",
+      "label": "walkthrough video"
+    }
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "App screens",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Choosing a photo",
+      "weeks": 5,
+      "delivers": [
+        "Choosing a photo screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Comparing results",
+      "weeks": 5,
+      "delivers": [
+        "Comparing results screens",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}

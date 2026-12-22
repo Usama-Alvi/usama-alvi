@@ -1,0 +1,123 @@
+{
+  "title": "Mercenaries",
+  "summary": "A booking app for hiring security guards.",
+  "category": "Security",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 33,
+  "client": "Mercenaries",
+  "platform": "Mobile app",
+  "cover": "/projects/mercenaries/cover.jpg",
+  "banner": "/projects/mercenaries/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Mercenaries lets people hire guards and lets guards manage their bookings.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "Clients start by hiring a guard or asking for a custom quote.",
+        "Guards see upcoming, pending and past bookings."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/mercenaries/cuts.mp4",
+          "poster": "/projects/mercenaries/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Finding a guard",
+      "body": [
+        "Guards can be searched on a map and filtered by distance, price and service type."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/mercenaries/screen-1.jpg",
+          "alt": "Mercenaries: Finding a guard",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Booking and payment",
+      "body": [
+        "Availability, booking charges, payment and messages are handled inside the app."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/mercenaries/screen-2.jpg",
+          "alt": "Mercenaries: Booking and payment",
+          "size": "wide",
+          "ratio": 1.6667
+        },
+        {
+          "type": "image",
+          "src": "/projects/mercenaries/screen-3.jpg",
+          "alt": "Mercenaries: more screens",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Booking flow",
+        "Map search",
+        "Two user types"
+      ]
+    }
+  ],
+  "problem": "Hiring protection needs trust, clear costs and a quick answer.",
+  "solution": "Guard profiles with rates, a booking flow with charges shown, and a separate view for guards.",
+  "services": [
+    "Booking flow",
+    "Map search",
+    "Two user types"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "screens on the cover"
+    },
+    {
+      "value": "9",
+      "label": "more screens shown"
+    },
+    {
+      "value": "1",
+      "label": "walkthrough video"
+    }
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "App screens",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Finding a guard",
+      "weeks": 5,
+      "delivers": [
+        "Finding a guard screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Booking and payment",
+      "weeks": 5,
+      "delivers": [
+        "Booking and payment screens",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}

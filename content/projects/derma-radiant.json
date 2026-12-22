@@ -1,0 +1,135 @@
+{
+  "title": "Derma Radiant",
+  "summary": "A warm, clear skincare storefront that moves a shopper from first look to monthly subscription.",
+  "category": "Beauty",
+  "year": "2024",
+  "theme": "light",
+  "featured": true,
+  "order": 0.5,
+  "client": "Derma Radiant",
+  "platform": "Web",
+  "services": [
+    "Website design",
+    "E-commerce",
+    "Subscription flow"
+  ],
+  "cover": "/projects/derma-radiant/cover.jpg",
+  "banner": "/projects/derma-radiant/banner.jpg",
+  "coverRatio": 1.9025,
+  "intro": "Derma Radiant is a skincare brand with three products and a monthly beauty box. The page had to show what each product does, why the ingredients can be trusted and how subscribing works.",
+  "results": [
+    {
+      "value": "1",
+      "label": "week from brief to delivery"
+    },
+    {
+      "value": "3",
+      "label": "products, one clear range"
+    },
+    {
+      "value": "3",
+      "label": "subscription plans, side by side"
+    }
+  ],
+  "delivered": [
+    "Storefront design",
+    "Product range",
+    "Subscription plans",
+    "Page walkthrough video"
+  ],
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "One page that sells single products and a subscription without making the shopper choose a path too early.",
+        "It opens on a real face and one hero product, then widens to the range, the proof and the plans."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/derma-radiant/cuts.mp4",
+          "poster": "/projects/derma-radiant/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "The range",
+      "body": [
+        "Skincare is easy to make confusing. Three colours, one price per product and one button keep the range easy to compare."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/derma-radiant/screen-1.jpg",
+          "alt": "Derma Radiant product range with prices",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Building trust",
+      "body": [
+        "Ingredients come before the ask: cruelty free, vegan and fragrance free are stated where the shopper is deciding.",
+        "Before and after stories then show the result in a customer's own words."
+      ],
+      "chips": [
+        "Website design",
+        "E-commerce",
+        "Subscription flow"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/derma-radiant/screen-2.jpg",
+          "alt": "Nature-inspired, science-perfected section",
+          "size": "wide"
+        },
+        {
+          "type": "image",
+          "src": "/projects/derma-radiant/screen-5.jpg",
+          "alt": "Before and after transformations section",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "label": "The subscription",
+      "body": [
+        "Three plans sit side by side with the total price shown, so the saving is visible and there is nothing to work out."
+      ],
+      "media": [
+        {
+          "type": "gallery",
+          "columns": 2,
+          "images": [
+            {
+              "src": "/projects/derma-radiant/screen-3.jpg",
+              "alt": "Subscription plans"
+            },
+            {
+              "src": "/projects/derma-radiant/screen-4.jpg",
+              "alt": "How it works in three steps"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": "1 week",
+  "phases": [
+    {
+      "name": "Storefront",
+      "weeks": 1,
+      "delivers": [
+        "Storefront design",
+        "Product range",
+        "Subscription plans",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}

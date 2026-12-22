@@ -1,0 +1,138 @@
+{
+  "title": "Botics",
+  "summary": "A marketplace and configurator where businesses build, quote and order collaborative robots.",
+  "category": "Robotics",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 8,
+  "client": "Botics",
+  "platform": "Web app",
+  "cover": "/projects/botics/cover.jpg",
+  "banner": "/projects/botics/banner.jpg",
+  "intro": "Botics sells robotic equipment to businesses. The product needed to carry a buyer from choosing an application to a quote, a payment and a tracked order.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The dashboard counts total orders, quotes, approved orders and pending orders, with an analytics chart and the latest order.",
+        "The top menu links Marketplace, E-commerce, Pricing and Configurator in one place."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/botics/cuts.mp4",
+          "poster": "/projects/botics/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/botics/toolkit.jpg",
+          "alt": "botics UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Quotes and the configurator",
+      "body": [
+        "Quotes lists each quote with its price, status, items and notes. Build Your Robot guides the buyer through four steps: application, equipment, model and component, with a live picture of the robot."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/botics/screen-1.jpg",
+          "alt": "Botics: Quotes",
+          "size": "wide",
+          "ratio": 1.6717
+        },
+        {
+          "type": "image",
+          "src": "/projects/botics/screen-2.jpg",
+          "alt": "Botics: the configurator",
+          "size": "wide",
+          "ratio": 1.7844
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Payment and orders",
+      "body": [
+        "The payment screen collects contact, shipping and billing details beside an order summary. Orders lists every order with its status and total, and shows shipment progress for the latest one."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/botics/screen-3.jpg",
+          "alt": "Botics: Payment",
+          "size": "wide",
+          "ratio": 1.6537
+        },
+        {
+          "type": "image",
+          "src": "/projects/botics/screen-4.jpg",
+          "alt": "Botics: orders",
+          "size": "wide",
+          "ratio": 1.8796
+        }
+      ],
+      "chips": [
+        "Marketplace design",
+        "Product configurator",
+        "Checkout and orders"
+      ]
+    }
+  ],
+  "problem": "Buying a robot online is complex: a buyer must choose an application, equipment and parts before asking for a price.",
+  "solution": "A four-step configurator with a live picture of the robot, then clear quotes, payment and order tracking.",
+  "services": [
+    "Marketplace design",
+    "Product configurator",
+    "Checkout and orders"
+  ],
+  "results": [
+    {
+      "value": "4",
+      "label": "steps in the robot configurator"
+    },
+    {
+      "value": "4",
+      "label": "order numbers on the dashboard"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    }
+  ],
+  "delivered": [
+    "Marketplace UI design",
+    "Configurator flow",
+    "Quotes, payment and orders",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Quotes and the configurator",
+      "weeks": 5,
+      "delivers": [
+        "Quotes and the configurator screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Payment and orders",
+      "weeks": 5,
+      "delivers": [
+        "Payment and orders screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.6717,
+  "thumb": "/projects/botics/thumb.jpg"
+}

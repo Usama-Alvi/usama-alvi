@@ -1,0 +1,138 @@
+{
+  "title": "Nurse Bridge",
+  "summary": "A staffing platform that connects healthcare facilities with nurses for open shifts.",
+  "category": "Health",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 14,
+  "client": "Nurse Bridge",
+  "platform": "Web app",
+  "cover": "/projects/nurse-bridge/cover.jpg",
+  "banner": "/projects/nurse-bridge/banner.jpg",
+  "intro": "Nurse Bridge helps a facility find a nurse for a shift and keep the work organised. The design covers requests, messages, a weekly calendar and facility details.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The dashboard shows pending and approved requests, a chart of scheduled hours and a list of alerts.",
+        "Top-rated and currently available nurses appear as cards with a rating and an Invite action."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/nurse-bridge/cuts.mp4",
+          "poster": "/projects/nurse-bridge/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/nurse-bridge/toolkit.jpg",
+          "alt": "nurse-bridge UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Dashboard and messages",
+      "body": [
+        "Messages is an inbox with a conversation next to it, unread badges and a field to type a reply. Shift requests show the nurse, rate per hour and shift time, with Accept and Reject buttons."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/nurse-bridge/screen-1.jpg",
+          "alt": "Nurse Bridge: Dashboard",
+          "size": "wide",
+          "ratio": 1.4634
+        },
+        {
+          "type": "image",
+          "src": "/projects/nurse-bridge/screen-2.jpg",
+          "alt": "Nurse Bridge: messages",
+          "size": "wide",
+          "ratio": 1.7174
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Schedule and facility",
+      "body": [
+        "Shift Schedule is a weekly calendar with nurses placed in their time slots. Facility Details shows photos of the hospital with its name, email and location."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/nurse-bridge/screen-3.jpg",
+          "alt": "Nurse Bridge: Schedule",
+          "size": "wide",
+          "ratio": 1.7174
+        },
+        {
+          "type": "image",
+          "src": "/projects/nurse-bridge/screen-4.jpg",
+          "alt": "Nurse Bridge: facility",
+          "size": "wide",
+          "ratio": 1.7174
+        }
+      ],
+      "chips": [
+        "Staffing platform design",
+        "Calendar and inbox",
+        "Facility profiles"
+      ]
+    }
+  ],
+  "problem": "Facilities need to fill shifts quickly, and nurses need to see requests, messages and schedules in one place.",
+  "solution": "A bright dashboard with requests and alerts, a message inbox, a weekly shift calendar and facility details.",
+  "services": [
+    "Staffing platform design",
+    "Calendar and inbox",
+    "Facility profiles"
+  ],
+  "results": [
+    {
+      "value": "4",
+      "label": "areas in the main menu"
+    },
+    {
+      "value": "2",
+      "label": "request counts on the dashboard"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    }
+  ],
+  "delivered": [
+    "Staffing platform UI design",
+    "Shift calendar",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Dashboard and messages",
+      "weeks": 5,
+      "delivers": [
+        "Dashboard and messages screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Schedule and facility",
+      "weeks": 5,
+      "delivers": [
+        "Schedule and facility screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.4634,
+  "thumb": "/projects/nurse-bridge/thumb.jpg"
+}

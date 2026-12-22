@@ -1,0 +1,138 @@
+{
+  "title": "TrustGuid",
+  "summary": "A dashboard for verifying callers and contacts, with usage, billing and a clear history.",
+  "category": "Security",
+  "year": "2023",
+  "theme": "light",
+  "featured": true,
+  "order": 2,
+  "client": "TrustGuid",
+  "platform": "Web app",
+  "cover": "/projects/trustguid/cover.jpg",
+  "banner": "/projects/trustguid/banner.jpg",
+  "intro": "TrustGuid helps a business confirm who is on the other end of a call. The product needed a dashboard that shows verification numbers at a glance and keeps contacts, billing and history close.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The overview shows verification counts and a history chart, with a table of recent verifications below.",
+        "Users, billing, contacts and verification each have their own screen, and the left menu stays the same on all of them."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/trustguid/cuts.mp4",
+          "poster": "/projects/trustguid/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/trustguid/toolkit.jpg",
+          "alt": "trustguid UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Users and billing",
+      "body": [
+        "The Users screen lists team members with their role and the channel they were invited from. Billing shows the current plan, extra tokens and a history of invoices."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/trustguid/screen-1.jpg",
+          "alt": "TrustGuid: Users",
+          "size": "wide",
+          "ratio": 1.5947
+        },
+        {
+          "type": "image",
+          "src": "/projects/trustguid/screen-2.jpg",
+          "alt": "TrustGuid: billing",
+          "size": "wide",
+          "ratio": 1.6652
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Verification and contacts",
+      "body": [
+        "Verification lists each request with its sender, token and type. Contacts holds the people who can be verified, with a clear status and an Add Contact action."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/trustguid/screen-3.jpg",
+          "alt": "TrustGuid: Verification",
+          "size": "wide",
+          "ratio": 1.8113
+        },
+        {
+          "type": "image",
+          "src": "/projects/trustguid/screen-4.jpg",
+          "alt": "TrustGuid: contacts",
+          "size": "wide",
+          "ratio": 1.8113
+        }
+      ],
+      "chips": [
+        "Dashboard design",
+        "Data tables",
+        "Billing screens"
+      ]
+    }
+  ],
+  "problem": "A team needs to see who is being verified and what it costs, without digging through separate screens.",
+  "solution": "A calm dashboard with verification numbers on top, and users, billing, contacts and history one click away.",
+  "services": [
+    "Dashboard design",
+    "Data tables",
+    "Billing screens"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "headline numbers on the overview"
+    },
+    {
+      "value": "4",
+      "label": "work areas in one menu"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    }
+  ],
+  "delivered": [
+    "Dashboard UI design",
+    "Billing and plans",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Users and billing",
+      "weeks": 5,
+      "delivers": [
+        "Users and billing screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Verification and contacts",
+      "weeks": 5,
+      "delivers": [
+        "Verification and contacts screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.5947,
+  "thumb": "/projects/trustguid/thumb.jpg"
+}

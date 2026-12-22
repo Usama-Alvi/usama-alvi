@@ -1,0 +1,123 @@
+{
+  "title": "Go Luxury",
+  "summary": "An app for booking yachts, cars and hotels.",
+  "category": "Travel",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 35,
+  "client": "Go Luxury",
+  "platform": "Mobile app",
+  "cover": "/projects/go-luxury/cover.jpg",
+  "banner": "/projects/go-luxury/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Go Luxury lets travellers find, compare and reserve premium stays and rides.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The home screen offers yachts, cars and hotels with popular places.",
+        "A listing shows the host, specifications and price."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/go-luxury/cuts.mp4",
+          "poster": "/projects/go-luxury/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Booking",
+      "body": [
+        "Guests choose dates, check the charges and pay, and can cancel a reservation."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/go-luxury/screen-1.jpg",
+          "alt": "Go Luxury: Booking",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Search and messages",
+      "body": [
+        "Filters, sorting and a chat with the host help narrow the choice."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/go-luxury/screen-2.jpg",
+          "alt": "Go Luxury: Search and messages",
+          "size": "wide",
+          "ratio": 1.6667
+        },
+        {
+          "type": "image",
+          "src": "/projects/go-luxury/screen-3.jpg",
+          "alt": "Go Luxury: more screens",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Marketplace",
+        "Booking",
+        "Chat"
+      ]
+    }
+  ],
+  "problem": "Expensive bookings need clear photos, prices and conditions before payment.",
+  "solution": "Large photos, filters for what matters and a full cost summary before paying.",
+  "services": [
+    "Marketplace",
+    "Booking",
+    "Chat"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "screens on the cover"
+    },
+    {
+      "value": "9",
+      "label": "more screens shown"
+    },
+    {
+      "value": "1",
+      "label": "walkthrough video"
+    }
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "App screens",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Booking",
+      "weeks": 5,
+      "delivers": [
+        "Booking screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Search and messages",
+      "weeks": 5,
+      "delivers": [
+        "Search and messages screens",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}

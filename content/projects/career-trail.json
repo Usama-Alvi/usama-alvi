@@ -1,0 +1,138 @@
+{
+  "title": "Career Trail",
+  "summary": "A dark learning platform that helps newcomers prepare for tech careers in Canada.",
+  "category": "Education",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 13,
+  "client": "Career Trail",
+  "platform": "Web app",
+  "cover": "/projects/career-trail/cover.jpg",
+  "banner": "/projects/career-trail/banner.jpg",
+  "intro": "Career Trail is a bootcamp for people who are new to Canada and want to work in tech. Live sessions, mock interviews and a personal schedule share one dark interface.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The Bootcamp page lists upcoming interactive sessions with the time, a short description and a Join Live Session button.",
+        "The menu links Bootcamp, Resume Builder, Mock Interviews, My Schedule and Profile."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/career-trail/cuts.mp4",
+          "poster": "/projects/career-trail/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/career-trail/toolkit.jpg",
+          "alt": "career-trail UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Schedule and mock interviews",
+      "body": [
+        "My Schedule lays sessions on a time line across the day. Mock Interviews plays a recorded interview and holds a video thread for feedback."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/career-trail/screen-1.jpg",
+          "alt": "Career Trail: Schedule",
+          "size": "wide",
+          "ratio": 1.5764
+        },
+        {
+          "type": "image",
+          "src": "/projects/career-trail/screen-2.jpg",
+          "alt": "Career Trail: mock interviews",
+          "size": "wide",
+          "ratio": 1.354
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Courses and assessment",
+      "body": [
+        "Course Details shows an introduction to communication with the next live session and collapsible sections. The Screening Assessment asks yes and no questions before the learner starts."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/career-trail/screen-3.jpg",
+          "alt": "Career Trail: Courses",
+          "size": "wide",
+          "ratio": 1.5484
+        },
+        {
+          "type": "image",
+          "src": "/projects/career-trail/screen-4.jpg",
+          "alt": "Career Trail: assessment",
+          "size": "wide",
+          "ratio": 1.7729
+        }
+      ],
+      "chips": [
+        "Learning platform design",
+        "Scheduling views",
+        "Assessment flow"
+      ]
+    }
+  ],
+  "problem": "Newcomers to Canada need to learn the workplace and prepare for tech jobs, with live classes and practice in one place.",
+  "solution": "A dark learning platform with a bootcamp page, a personal schedule, mock interviews and a short screening assessment.",
+  "services": [
+    "Learning platform design",
+    "Scheduling views",
+    "Assessment flow"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "live sessions on the bootcamp page"
+    },
+    {
+      "value": "5",
+      "label": "areas in the main menu"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    }
+  ],
+  "delivered": [
+    "Learning platform UI design",
+    "Schedule and mock interviews",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Schedule and mock interviews",
+      "weeks": 5,
+      "delivers": [
+        "Schedule and mock interviews screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Courses and assessment",
+      "weeks": 5,
+      "delivers": [
+        "Courses and assessment screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.5764,
+  "thumb": "/projects/career-trail/thumb.jpg"
+}

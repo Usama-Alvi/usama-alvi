@@ -1,0 +1,138 @@
+{
+  "title": "Usearch",
+  "summary": "A research tool that tracks competitors, news and deals in commercial real estate.",
+  "category": "Real estate",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 12,
+  "client": "Usearch",
+  "platform": "Web app",
+  "cover": "/projects/usearch/cover.jpg",
+  "banner": "/projects/usearch/banner.jpg",
+  "intro": "Usearch is built for people who invest in property. It collects news, competitors, brokerage firms and transactions, and lets users narrow them down quickly.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The menu groups investment management, direct lenders, product specialists and credit ops.",
+        "Each view keeps filters at the left so the list can be narrowed without leaving the page."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/usearch/cuts.mp4",
+          "poster": "/projects/usearch/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/usearch/toolkit.jpg",
+          "alt": "usearch UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Map and search feed",
+      "body": [
+        "The Competitors Map pins locations on a map with a detail card for each. Search Feed lists news and press releases with tags, companies, states and cities."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/usearch/screen-1.jpg",
+          "alt": "Usearch: Map",
+          "size": "wide",
+          "ratio": 1.6007
+        },
+        {
+          "type": "image",
+          "src": "/projects/usearch/screen-2.jpg",
+          "alt": "Usearch: search feed",
+          "size": "wide",
+          "ratio": 1.7819
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Smart filters and onboarding",
+      "body": [
+        "Smart Filters adds a date range picker with quick presets, plus source and company filters. Onboarding is a login screen with an introduction beside the form."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/usearch/screen-3.jpg",
+          "alt": "Usearch: Smart filters",
+          "size": "wide",
+          "ratio": 1.7574
+        },
+        {
+          "type": "image",
+          "src": "/projects/usearch/screen-4.jpg",
+          "alt": "Usearch: onboarding",
+          "size": "wide",
+          "ratio": 1.9835
+        }
+      ],
+      "chips": [
+        "Research tool design",
+        "Map and search feed",
+        "Filters and onboarding"
+      ]
+    }
+  ],
+  "problem": "Investors in property follow news, competitors and deals across many sources, and it is hard to narrow them down.",
+  "solution": "One search feed with a map, tags and smart filters that keep the list short and relevant.",
+  "services": [
+    "Research tool design",
+    "Map and search feed",
+    "Filters and onboarding"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "ways to explore: map, feed and filters"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    },
+    {
+      "value": "1",
+      "label": "search feed for news and deals"
+    }
+  ],
+  "delivered": [
+    "Research tool UI design",
+    "Map and filters",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Map and search feed",
+      "weeks": 5,
+      "delivers": [
+        "Map and search feed screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Smart filters and onboarding",
+      "weeks": 5,
+      "delivers": [
+        "Smart filters and onboarding screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.6007,
+  "thumb": "/projects/usearch/thumb.jpg"
+}

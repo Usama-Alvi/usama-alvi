@@ -1,0 +1,167 @@
+{
+  "title": "Recognize",
+  "summary": "A calm, confident landing page that earns the trust of parents and HR leaders at first glance.",
+  "category": "Health",
+  "year": "2024",
+  "theme": "dark",
+  "featured": true,
+  "order": 0,
+  "client": "Recognize",
+  "timeline": "1 week",
+  "platform": "Web",
+  "services": [
+    "Landing page design",
+    "Responsive layouts"
+  ],
+  "problem": "Recognize offers care that is easy to doubt and hard to explain. Visitors needed to feel safe before they would ask for anything.",
+  "solution": "A calm, spacious page that builds trust first, explains the care in three clear steps, and leads to one simple action: the guide.",
+  "results": [
+    {
+      "value": "1",
+      "label": "week from brief to delivery"
+    },
+    {
+      "value": "11",
+      "label": "sections, each with one job"
+    },
+    {
+      "value": "8",
+      "label": "screen sizes tested"
+    }
+  ],
+  "delivered": [
+    "Landing page design",
+    "Mobile and desktop layouts",
+    "Page walkthrough video"
+  ],
+  "phases": [
+    {
+      "name": "Landing page",
+      "weeks": 1,
+      "delivers": [
+        "Landing page design",
+        "Mobile and desktop layouts",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "cover": "/projects/recognize-landing/cover.jpg",
+  "intro": "Recognize is a perinatal mental health platform for companies. They needed one page that explains their care clearly and turns a cautious visitor into a guide download.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "Recognize helps companies support expectant and new parents at work, with assessments, live support and a private membership.",
+        "The landing page is where HR leaders first meet the service, so it has to feel calm, credible and easy to act on."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/recognize-landing/cuts.mp4",
+          "poster": "/projects/recognize-landing/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "The challenge",
+      "body": [
+        "Recognize offers care that is easy to doubt and hard to explain. Visitors needed to feel safe before they would ask for anything."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/recognize-landing/screen-1.jpg",
+          "alt": "Recognize services section",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "The approach",
+      "body": [
+        "A calm, spacious page that builds trust first, explains the care in three clear steps, and leads to one simple action: the guide.",
+        "Each section has one job: prove it, explain it, then invite the next step."
+      ],
+      "chips": [
+        "Landing page design",
+        "Responsive layouts"
+      ],
+      "media": [
+        {
+          "type": "gallery",
+          "columns": 2,
+          "images": [
+            {
+              "src": "/projects/recognize-landing/screen-2.jpg",
+              "alt": "Step inside section"
+            },
+            {
+              "src": "/projects/recognize-landing/screen-3.jpg",
+              "alt": "Three-step onboarding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "label": "The thinking",
+      "media": [
+        {
+          "type": "research",
+          "label": "Research",
+          "title": "What guided the design",
+          "facts": [
+            {
+              "value": "6",
+              "label": "trust logos at the top"
+            },
+            {
+              "value": "3",
+              "label": "steps to get started"
+            },
+            {
+              "value": "1",
+              "label": "action, everywhere"
+            }
+          ],
+          "insights": [
+            {
+              "title": "Trust comes first",
+              "body": "Parents and HR leaders are asked to share something personal, so proof and a calm opening come before any request."
+            },
+            {
+              "title": "One clear action",
+              "body": "Every section leads to the same place, the guide download, so nobody has to choose."
+            },
+            {
+              "title": "Room to read",
+              "body": "Care and support are weighty subjects. Large headings, short lines and open space keep the page easy to take in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "label": "The people",
+      "body": [
+        "A founder story closes the page, so the care behind the service has a face and a voice."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/recognize-landing/screen-4.jpg",
+          "alt": "Founder section",
+          "size": "wide"
+        }
+      ]
+    }
+  ],
+  "layout": "story",
+  "coverRatio": 1.7778,
+  "banner": "/projects/recognize-landing/banner.jpg"
+}

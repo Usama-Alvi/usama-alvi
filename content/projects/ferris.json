@@ -1,0 +1,123 @@
+{
+  "title": "Ferris",
+  "summary": "An app where people give away items they no longer need to others nearby.",
+  "category": "Community",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 24,
+  "client": "Ferris",
+  "platform": "Mobile app",
+  "cover": "/projects/ferris/cover.jpg",
+  "banner": "/projects/ferris/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Ferris connects people who have something to give with neighbours who can use it.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The home screen shows recommended items with their distance.",
+        "An item page shows photos, condition, category, who posted it and where it is."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/ferris/cuts.mp4",
+          "poster": "/projects/ferris/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Giving an item",
+      "body": [
+        "Add photos, choose the condition and category, and post. Messages are split into giving and getting."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/ferris/screen-1.jpg",
+          "alt": "Ferris: Giving an item",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Joining and rewards",
+      "body": [
+        "Onboarding explains the idea. Points and levels reward people who keep giving."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/ferris/screen-2.jpg",
+          "alt": "Ferris: Joining and rewards",
+          "size": "wide",
+          "ratio": 1.6667
+        },
+        {
+          "type": "image",
+          "src": "/projects/ferris/screen-3.jpg",
+          "alt": "Ferris: more screens",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Listings",
+        "Messaging",
+        "Rewards"
+      ]
+    }
+  ],
+  "problem": "Useful things get thrown away because passing them on takes too much effort.",
+  "solution": "Post an item with a few taps, and browse what is available close by.",
+  "services": [
+    "Listings",
+    "Messaging",
+    "Rewards"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "screens on the cover"
+    },
+    {
+      "value": "9",
+      "label": "more screens shown"
+    },
+    {
+      "value": "1",
+      "label": "walkthrough video"
+    }
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "App screens",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Giving an item",
+      "weeks": 5,
+      "delivers": [
+        "Giving an item screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Joining and rewards",
+      "weeks": 5,
+      "delivers": [
+        "Joining and rewards screens",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}

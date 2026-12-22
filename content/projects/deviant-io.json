@@ -1,0 +1,138 @@
+{
+  "title": "Deviant.io",
+  "summary": "A dark banking and bookkeeping dashboard for payments, invoices and plans.",
+  "category": "Fintech",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 9,
+  "client": "Deviant.io",
+  "platform": "Web app",
+  "cover": "/projects/deviant-io/cover.jpg",
+  "banner": "/projects/deviant-io/banner.jpg",
+  "intro": "Deviant.io helps small companies keep their bank data and bookkeeping together. The dark interface had to keep dense tables readable.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The overview shows balances, transactions, and incoming and outgoing payments for the week.",
+        "Filters, tags and booking information sit on top of the transactions table."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/deviant-io/cuts.mp4",
+          "poster": "/projects/deviant-io/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/deviant-io/toolkit.jpg",
+          "alt": "deviant-io UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Transactions and invoices",
+      "body": [
+        "Transactions Detail has filters by bank account, tags and date, with comments on each row. The Invoice screen lists invoices with their date, number and amount and a download link."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/deviant-io/screen-1.jpg",
+          "alt": "Deviant.io: Transactions",
+          "size": "wide",
+          "ratio": 1.5553
+        },
+        {
+          "type": "image",
+          "src": "/projects/deviant-io/screen-2.jpg",
+          "alt": "Deviant.io: invoices",
+          "size": "wide",
+          "ratio": 1.5323
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Plans and sign-up",
+      "body": [
+        "Subscription compares plans side by side, including a referral plan. Sign Up connects a bank service and explains what the user can do next."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/deviant-io/screen-3.jpg",
+          "alt": "Deviant.io: Plans",
+          "size": "wide",
+          "ratio": 1.5323
+        },
+        {
+          "type": "image",
+          "src": "/projects/deviant-io/screen-4.jpg",
+          "alt": "Deviant.io: sign-up",
+          "size": "wide",
+          "ratio": 1.5323
+        }
+      ],
+      "chips": [
+        "Dashboard design",
+        "Data tables",
+        "Plans and sign-up"
+      ]
+    }
+  ],
+  "problem": "Small companies keep bank data, invoices and plans in separate places, and dense tables are hard to read.",
+  "solution": "A dark, focused dashboard where balances, transactions, invoices and plans share one clear system.",
+  "services": [
+    "Dashboard design",
+    "Data tables",
+    "Plans and sign-up"
+  ],
+  "results": [
+    {
+      "value": "4",
+      "label": "plans compared side by side"
+    },
+    {
+      "value": "2",
+      "label": "sign-up options"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    }
+  ],
+  "delivered": [
+    "Dashboard UI design",
+    "Plans and sign-up",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Transactions and invoices",
+      "weeks": 5,
+      "delivers": [
+        "Transactions and invoices screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Plans and sign-up",
+      "weeks": 5,
+      "delivers": [
+        "Plans and sign-up screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.5553,
+  "thumb": "/projects/deviant-io/thumb.jpg"
+}

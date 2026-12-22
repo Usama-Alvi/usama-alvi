@@ -1,0 +1,123 @@
+{
+  "title": "Sparko",
+  "summary": "An app for setting up a home EV charger and finding charging stations nearby.",
+  "category": "Mobility",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 20,
+  "client": "Sparko",
+  "platform": "Mobile app",
+  "cover": "/projects/sparko/cover.jpg",
+  "banner": "/projects/sparko/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Sparko helps electric car owners set up their charger, find a station and keep track of what each charge costs.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The home screen shows the charger, whether the car is plugged in, and shortcuts for schedule and reminders.",
+        "The network view shows nearby stations on a map, and activity shows cost, energy and distance."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/sparko/cuts.mp4",
+          "poster": "/projects/sparko/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Setting up the charger",
+      "body": [
+        "Setup runs one question at a time, from breaker amperage to notifications, and ends with a clear ready state."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/sparko/screen-1.jpg",
+          "alt": "Sparko: Setting up the charger",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Stations and activity",
+      "body": [
+        "Each station has its price and availability. Recent charges, settings and payment stay one tap away."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/sparko/screen-2.jpg",
+          "alt": "Sparko: Stations and activity",
+          "size": "wide",
+          "ratio": 1.6667
+        },
+        {
+          "type": "image",
+          "src": "/projects/sparko/screen-3.jpg",
+          "alt": "Sparko: more screens",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Charger setup",
+        "Station map",
+        "Payments"
+      ]
+    }
+  ],
+  "problem": "Drivers need to know where to charge, whether the charger is ready and what it will cost.",
+  "solution": "One app with the charger status on the home screen, a station map and a simple cost history.",
+  "services": [
+    "Charger setup",
+    "Station map",
+    "Payments"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "screens on the cover"
+    },
+    {
+      "value": "9",
+      "label": "more screens shown"
+    },
+    {
+      "value": "1",
+      "label": "walkthrough video"
+    }
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "App screens",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Setting up the charger",
+      "weeks": 5,
+      "delivers": [
+        "Setting up the charger screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Stations and activity",
+      "weeks": 5,
+      "delivers": [
+        "Stations and activity screens",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}

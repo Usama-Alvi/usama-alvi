@@ -1,0 +1,138 @@
+{
+  "title": "Accel Events",
+  "summary": "A virtual event hub with a lobby, live sessions, exhibitors, people and agenda.",
+  "category": "Events",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 10,
+  "client": "Accel Events",
+  "platform": "Web app",
+  "cover": "/projects/accel-events/cover.jpg",
+  "banner": "/projects/accel-events/banner.jpg",
+  "intro": "Accel Events brings a conference online. The hub keeps attendees, sessions and sponsors together, with chat running beside the content.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The lobby shows a welcome banner with a social feed, and a chat panel lists who is online.",
+        "A blue left menu links Lobby, Stage, Sessions, Networking, Expo and People."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/accel-events/cuts.mp4",
+          "poster": "/projects/accel-events/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/accel-events/toolkit.jpg",
+          "alt": "accel-events UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Live stream and exhibitors",
+      "body": [
+        "The live-stream screen puts the video call beside chat with polls and Q&A. Exhibitors shows a company profile with a video, and a button to request a meeting."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/accel-events/screen-1.jpg",
+          "alt": "Accel Events: Live stream",
+          "size": "wide",
+          "ratio": 1.5299
+        },
+        {
+          "type": "image",
+          "src": "/projects/accel-events/screen-2.jpg",
+          "alt": "Accel Events: exhibitors",
+          "size": "wide",
+          "ratio": 1.6067
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "People and agenda",
+      "body": [
+        "People lists attendees with a Connect button on each card. Agenda shows sessions by day with a Join button and a bookmark."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/accel-events/screen-3.jpg",
+          "alt": "Accel Events: People",
+          "size": "wide",
+          "ratio": 1.6007
+        },
+        {
+          "type": "image",
+          "src": "/projects/accel-events/screen-4.jpg",
+          "alt": "Accel Events: agenda",
+          "size": "wide",
+          "ratio": 1.596
+        }
+      ],
+      "chips": [
+        "Event platform design",
+        "Live session layouts",
+        "Networking screens"
+      ]
+    }
+  ],
+  "problem": "A virtual conference has to hold video, chat, exhibitors and people at once without overwhelming the attendee.",
+  "solution": "One event hub with a simple menu, a live stage next to chat, and clear paths to exhibitors, people and the agenda.",
+  "services": [
+    "Event platform design",
+    "Live session layouts",
+    "Networking screens"
+  ],
+  "results": [
+    {
+      "value": "6",
+      "label": "areas in the main menu"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    },
+    {
+      "value": "1",
+      "label": "hub for the whole event"
+    }
+  ],
+  "delivered": [
+    "Event hub UI design",
+    "Live stream layout",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Live stream and exhibitors",
+      "weeks": 5,
+      "delivers": [
+        "Live stream and exhibitors screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "People and agenda",
+      "weeks": 5,
+      "delivers": [
+        "People and agenda screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.5299,
+  "thumb": "/projects/accel-events/thumb.jpg"
+}

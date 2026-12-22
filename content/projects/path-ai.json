@@ -1,0 +1,138 @@
+{
+  "title": "Path AI",
+  "summary": "An AI career mentor that coaches job search, skills, resumes and interviews in one place.",
+  "category": "Education",
+  "year": "2023",
+  "theme": "light",
+  "featured": true,
+  "order": 1,
+  "client": "Path AI",
+  "platform": "Web app",
+  "cover": "/projects/path-ai/cover.jpg",
+  "banner": "/projects/path-ai/banner.jpg",
+  "intro": "Path AI is a career platform built around one assistant. A learner says what they need, and the product opens the right tool: a career coach, a skills trainer, resume prep or interview prep.",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The home screen greets the user and asks how it can help, with four tool cards underneath: Career Coach, Skills Trainer, Resume Prep and Interview Prep.",
+        "Pricing is part of the design too, with a free plan and monthly and annual paid plans."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/path-ai/cuts.mp4",
+          "poster": "/projects/path-ai/cuts.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/projects/path-ai/toolkit.jpg",
+          "alt": "path-ai UI components and layouts",
+          "size": "wide",
+          "ratio": 1.418
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Career coach and skills trainer",
+      "body": [
+        "Career Coach lists matched jobs with an Apply button for each one. Skills Trainer starts a chat and suggests topics such as software engineering, GMAT, MCAT and LSAT."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/path-ai/screen-1.jpg",
+          "alt": "Path AI: Career coach",
+          "size": "wide",
+          "ratio": 1.598
+        },
+        {
+          "type": "image",
+          "src": "/projects/path-ai/screen-2.jpg",
+          "alt": "Path AI: skills trainer",
+          "size": "wide",
+          "ratio": 1.6067
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Resume and interview prep",
+      "body": [
+        "The resume builder walks through steps and shows a score with a breakdown. AI Interview asks one question at a time, then shows a suggested answer and feedback."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/path-ai/screen-3.jpg",
+          "alt": "Path AI: Resume",
+          "size": "wide",
+          "ratio": 1.6652
+        },
+        {
+          "type": "image",
+          "src": "/projects/path-ai/screen-4.jpg",
+          "alt": "Path AI: interview prep",
+          "size": "wide",
+          "ratio": 1.6717
+        }
+      ],
+      "chips": [
+        "Web app design",
+        "AI chat interface",
+        "Pricing screens"
+      ]
+    }
+  ],
+  "problem": "Looking for work means switching between job boards, practice tools and resume editors, and each one starts from zero.",
+  "solution": "One assistant that opens the right tool: a career coach, a skills trainer, resume prep or interview prep.",
+  "services": [
+    "Web app design",
+    "AI chat interface",
+    "Pricing screens"
+  ],
+  "results": [
+    {
+      "value": "4",
+      "label": "tools in one assistant"
+    },
+    {
+      "value": "3",
+      "label": "pricing plans designed"
+    },
+    {
+      "value": "4",
+      "label": "key screens shown"
+    }
+  ],
+  "delivered": [
+    "Web app UI design",
+    "Component library",
+    "Pricing plans",
+    "Page walkthrough video"
+  ],
+  "layout": "story",
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Career coach and skills trainer",
+      "weeks": 5,
+      "delivers": [
+        "Career coach and skills trainer screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Resume and interview prep",
+      "weeks": 5,
+      "delivers": [
+        "Resume and interview prep screens",
+        "Page walkthrough video"
+      ]
+    }
+  ],
+  "coverRatio": 1.598,
+  "thumb": "/projects/path-ai/thumb.jpg"
+}

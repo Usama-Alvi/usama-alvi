@@ -1,0 +1,125 @@
+{
+  "title": "Top Shelf",
+  "summary": "An online store that takes a shopper from first look to a finished order, with a referral built into the product page.",
+  "category": "E-commerce",
+  "year": "2022",
+  "theme": "light",
+  "featured": true,
+  "order": 0.25,
+  "client": "Top Shelf",
+  "platform": "Web",
+  "services": [
+    "Website design",
+    "Product page",
+    "Referral flow",
+    "Checkout"
+  ],
+  "cover": "/projects/top-shelf/cover.jpg",
+  "banner": "/projects/top-shelf/banner.jpg",
+  "coverRatio": 1.6231,
+  "intro": "Top Shelf is an online store with many products, clear shipping promises and customers who like to bring friends. I designed three connected pages and kept each one focused on the next step.",
+  "results": [
+    {
+      "value": "3",
+      "label": "pages designed as one system"
+    },
+    {
+      "value": "4",
+      "label": "steps from sign-up to delivery"
+    },
+    {
+      "value": "4",
+      "label": "ways to share a referral"
+    }
+  ],
+  "delivered": [
+    "Landing page",
+    "Product page with a referral tab",
+    "Order-complete page",
+    "Page walkthrough video"
+  ],
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "Three pages that work together: a landing page, a product page and an order-complete page.",
+        "The product page carries one new idea, a Refer a Friend tab, so a happy customer can share the store without leaving the product."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/top-shelf/cuts.mp4",
+          "poster": "/projects/top-shelf/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "The landing page",
+      "body": [
+        "The page opens on a clear offer, then gives three reasons to trust the store: reliable shipping, safe payment and fair pricing. Best sellers follow straight away, so choosing starts within the first scroll."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/top-shelf/screen-1.jpg",
+          "alt": "Best sellers section of the Top Shelf landing page",
+          "size": "wide"
+        },
+        {
+          "type": "image",
+          "src": "/projects/top-shelf/screen-2.jpg",
+          "alt": "Six reasons to choose Top Shelf",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Product page and referral",
+      "body": [
+        "Everything needed to decide sits beside the photo: effects, aromas, weight options, add-ons and the order summary above the Add to Cart button.",
+        "A Refer a Friend tab sits next to Description and Reviews. It offers a link and a coupon code to copy, buttons for Facebook, Twitter and WhatsApp, and a form to send invitations by email. The link and code unlock after a first order, and the page says so plainly."
+      ],
+      "chips": [
+        "Website design",
+        "Product page",
+        "Referral flow",
+        "Checkout"
+      ],
+      "media": [
+        {
+          "type": "gallery",
+          "columns": 2,
+          "images": [
+            {
+              "src": "/projects/top-shelf/screen-3.jpg",
+              "alt": "Product page with options and order summary"
+            },
+            {
+              "src": "/projects/top-shelf/screen-4.jpg",
+              "alt": "Refer a Friend tab with link, coupon code and sharing buttons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "label": "Order complete",
+      "body": [
+        "After payment, a three-step progress bar shows the order is done. Each item keeps its price, and the total lists shipping, discount and points. One Shop Now button invites the next order."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/top-shelf/screen-5.jpg",
+          "alt": "Order complete page with items and totals",
+          "size": "wide"
+        }
+      ]
+    }
+  ],
+  "timeline": "1.5 weeks"
+}

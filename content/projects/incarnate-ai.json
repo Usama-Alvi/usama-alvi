@@ -1,0 +1,123 @@
+{
+  "title": "Incarnate AI",
+  "summary": "An app that turns your photos into AI generated avatars.",
+  "category": "AI",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 21,
+  "client": "Incarnate AI",
+  "platform": "Mobile app",
+  "cover": "/projects/incarnate-ai/cover.jpg",
+  "banner": "/projects/incarnate-ai/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Incarnate AI takes a set of photos from the user and returns avatars in different styles.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "The home screen starts with one action, create avatars, followed by examples of the results.",
+        "A guidelines screen explains which photos work well before the user uploads any."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/incarnate-ai/cuts.mp4",
+          "poster": "/projects/incarnate-ai/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "Ordering avatars",
+      "body": [
+        "The user picks a package, uploads photos and follows the order from placed to complete."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/incarnate-ai/screen-1.jpg",
+          "alt": "Incarnate AI: Ordering avatars",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "The results",
+      "body": [
+        "Finished avatars are shown in a grid, where the user can select, open and save each one."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/incarnate-ai/screen-2.jpg",
+          "alt": "Incarnate AI: The results",
+          "size": "wide",
+          "ratio": 1.6667
+        },
+        {
+          "type": "image",
+          "src": "/projects/incarnate-ai/screen-3.jpg",
+          "alt": "Incarnate AI: more screens",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Dark interface",
+        "Upload flow",
+        "Order tracking"
+      ]
+    }
+  ],
+  "problem": "Good results depend on good photos, and users need to know what to upload and what happens next.",
+  "solution": "Clear photo guidelines before upload, simple packages and an order screen that shows progress.",
+  "services": [
+    "Dark interface",
+    "Upload flow",
+    "Order tracking"
+  ],
+  "results": [
+    {
+      "value": "3",
+      "label": "screens on the cover"
+    },
+    {
+      "value": "9",
+      "label": "more screens shown"
+    },
+    {
+      "value": "1",
+      "label": "walkthrough video"
+    }
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "App screens",
+    "Component library",
+    "Page walkthrough video"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Ordering avatars",
+      "weeks": 5,
+      "delivers": [
+        "Ordering avatars screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "The results",
+      "weeks": 5,
+      "delivers": [
+        "The results screens",
+        "Page walkthrough video"
+      ]
+    }
+  ]
+}
