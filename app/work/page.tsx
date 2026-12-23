@@ -4,11 +4,18 @@ import type { CSSProperties } from "react";
 import ProjectCard from "@/components/ProjectCard";
 import { Arrow } from "@/components/Text";
 import SectionHead from "@/components/SectionHead";
+import JsonLd from "@/components/JsonLd";
+import { og, ogImage, workGraph } from "@/lib/seo";
 import { getCategories, getProjects, pad } from "@/lib/projects";
 
+const title = "Portfolio";
+const description = "UI/UX design case studies: mobile apps, dashboards, SaaS products and online stores, each with real screens.";
+
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Selected product design projects: apps, dashboards, design systems and more.",
+  title,
+  description,
+  alternates: { canonical: "/work" },
+  openGraph: { ...og, url: "/work", title, description, images: [ogImage] },
 };
 
 export default function WorkArchive() {
@@ -16,6 +23,7 @@ export default function WorkArchive() {
   const cats = getCategories();
   return (
     <div className="archive" data-archive data-mode="grid">
+      <JsonLd data={workGraph(projects)} />
       <section className="archive__hero wrap">
         <SectionHead
           as="h1"

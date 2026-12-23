@@ -79,7 +79,7 @@ Image tips: export as **WebP**, ~2000px wide for full-width shots, ~1600px for t
    git push -u origin main
    ```
 2. Go to vercel.com → **Add New → Project** → import the repo → **Deploy** (no settings needed).
-3. Put the live URL into `site.url` in `content/site.ts` (used for SEO and the sitemap).
+3. Set your address and connect Google: see `SEO-SETUP.md`.
 
 ## Motion: how it works
 

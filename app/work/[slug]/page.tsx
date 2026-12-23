@@ -7,6 +7,8 @@ import CaseStory from "@/components/CaseStory";
 import Media from "@/components/Media";
 import ProjectCard from "@/components/ProjectCard";
 import { Arrow, Chars, Tag, Words } from "@/components/Text";
+import JsonLd from "@/components/JsonLd";
+import { caseGraph, og } from "@/lib/seo";
 import { getProject, getProjects } from "@/lib/projects";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -19,7 +21,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = getProject(slug);
   if (!p) return {};
-  return { title: p.title, description: p.summary, openGraph: { images: [p.cover] } };
+  const title = `${p.title}: ${p.category} UI/UX case study`;
+  const url = `/work/${p.slug}`;
+  const images = [{ url: p.banner ?? p.cover, alt: p.title }];
+  return {
+    title,
+    description: p.summary,
+    alternates: { canonical: url },
+    openGraph: { ...og, type: "article", url, title, description: p.summary, images },
+    twitter: { card: "summary_large_image", title, description: p.summary, images },
+  };
 }
 
 export default async function CaseStudy({ params }: Props) {
@@ -38,11 +49,17 @@ export default async function CaseStudy({ params }: Props) {
   ].filter(([, v]) => v) as [string, string][];
 
   if (p.layout !== "classic") {
-    return <CaseStory p={p} more={more} timeline={p.phases ? <TimelineRows phases={p.phases} delivered={p.delivered} /> : null} />;
+    return (
+      <>
+        <JsonLd data={caseGraph(p)} />
+        <CaseStory p={p} more={more} timeline={p.phases ? <TimelineRows phases={p.phases} delivered={p.delivered} /> : null} />
+      </>
+    );
   }
 
   return (
     <article className="case">
+      <JsonLd data={caseGraph(p)} />
       <section className="case__hero wrap">
         <div className="case__top">
           <Link href="/work" className="back" data-magnetic="0.3">
@@ -50,8 +67,7 @@ export default async function CaseStudy({ params }: Props) {
           </Link>
           <span className="chip chip--mono" data-reveal="fade">{p.category}</span>
         </div>
-        <h1 className="case__title" data-reveal="chars">
-          <span className="sr-only">{p.title}</span>
+        <h1 className="case__title" data-reveal="chars" aria-label={p.title}>
           <Chars text={p.title} />
         </h1>
         <p className="case__summary" data-reveal="words">

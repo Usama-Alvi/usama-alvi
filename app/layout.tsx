@@ -6,22 +6,30 @@ import Motion from "@/components/Motion";
 import Intro from "@/components/Intro";
 import Concierge from "@/components/Concierge";
 import { site, fullName } from "@/content/site";
+import JsonLd from "@/components/JsonLd";
+import { base, og, ogImage, siteGraph } from "@/lib/seo";
 import "./globals.css";
 
 const sans = Familjen_Grotesk({ subsets: ["latin"], weight: ["400", "500"], variable: "--f-sans", display: "swap" });
 const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--f-serif", display: "swap" });
 
+const summary = `${site.role} in ${site.location}. ${site.description}`;
+
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
+  metadataBase: new URL(base),
   title: { default: `${fullName} — ${site.role}`, template: `%s — ${fullName}` },
-  description: site.description,
-  openGraph: {
-    title: `${fullName} — ${site.role}`,
-    description: site.description,
-    images: ["/images/og.jpg"],
-    type: "website",
-  },
+  description: summary,
+  applicationName: fullName,
+  authors: [{ name: fullName, url: base }],
+  creator: fullName,
+  keywords: [site.role, "UI/UX designer in Lahore", "product designer", "mobile app design", "dashboard design", "website design", "UX research", "design systems"],
+  openGraph: { ...og, title: `${fullName} — ${site.role}`, description: summary, images: [ogImage] },
   twitter: { card: "summary_large_image" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_VERIFICATION ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } : undefined,
+  },
 };
 
 export const viewport: Viewport = {
@@ -41,6 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </noscript>
       </head>
       <body>
+        <JsonLd data={siteGraph()} />
         <Intro />
         <Header />
         <main className="page">{children}</main>

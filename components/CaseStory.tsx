@@ -35,8 +35,7 @@ export default function CaseStory({ p, more, timeline }: { p: Project; more: Pro
           </Link>
           <span className="chip chip--mono" data-reveal="fade">{p.category}</span>
         </div>
-        <h1 className="case__title" data-reveal="chars">
-          <span className="sr-only">{p.title}</span>
+        <h1 className="case__title" data-reveal="chars" aria-label={p.title}>
           {/* each word stays whole; long titles wrap between words */}
           {p.title.split(" ").map((word, i, all) => (
             <Fragment key={i}>

@@ -18,7 +18,8 @@ export const site = {
   timeZone: "Asia/Karachi",
   email: "osama.alvi.ua@gmail.com",
   available: true,
-  url: "https://your-portfolio.vercel.app", // ← replace after first deploy
+  /** Your live address. When you buy a domain, set NEXT_PUBLIC_SITE_URL in Vercel (see SEO-SETUP.md). */
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://usama-alvi.vercel.app",
 
   /** One-line positioning used in the hero and SEO description */
   tagline: "designing calm products for complex problems.",
