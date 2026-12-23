@@ -1,0 +1,106 @@
+{
+  "title": "Function of Beauty",
+  "summary": "A hair care store where the product is made after you answer a quiz.",
+  "category": "E-commerce",
+  "year": "2022",
+  "theme": "light",
+  "featured": false,
+  "order": 3.5,
+  "client": "Function of Beauty",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Our story page",
+    "Standards page"
+  ],
+  "cover": "/projects/function-of-beauty/cover.jpg",
+  "banner": "/projects/function-of-beauty/banner.jpg",
+  "thumb": "/projects/function-of-beauty/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Custom shampoo is a new idea for many people. The pages explain it in three steps and keep the quiz one click away.",
+  "delivered": [
+    "Home page design",
+    "Our story page",
+    "Standards page"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "The headline says what is different in two words, and Take the Quiz is the only button competing for attention.",
+        "Soft colour blocks separate each topic, so a long page still feels short."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/function-of-beauty/cuts.mp4",
+          "poster": "/projects/function-of-beauty/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "label": "How it works",
+      "body": [
+        "Quiz, formula, delivery. Each step has one photo, a short paragraph and its own button, so someone convinced at step one does not need to scroll to act."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/function-of-beauty/screen-1.jpg",
+          "alt": "Three steps: quiz, formulation and delivery",
+          "size": "inset",
+          "ratio": 0.9089
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "label": "What is inside",
+      "body": [
+        "Mask, serum and purple shampoo are offered as extras to customise. Ingredient promises are turned into five round badges that can be read without reading a paragraph."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/function-of-beauty/screen-2.jpg",
+          "alt": "Add-on products to customise",
+          "size": "wide",
+          "ratio": 2.0627
+        },
+        {
+          "type": "image",
+          "src": "/projects/function-of-beauty/screen-3.jpg",
+          "alt": "Ingredient promises shown as badges",
+          "size": "wide",
+          "ratio": 1.6947
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "label": "The people behind it",
+      "body": [
+        "The story page opens with the three founders and their handwritten names. When a product is mixed for one person, it helps to see who is doing the mixing."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/function-of-beauty/screen-4.jpg",
+          "alt": "Founders on the our story page",
+          "size": "wide",
+          "ratio": 1.3234
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Quiz entry points",
+        "Our story",
+        "Our standards"
+      ]
+    }
+  ],
+  "timeline": "3 weeks"
+}

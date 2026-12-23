@@ -93,20 +93,6 @@
     "Calendar and inbox",
     "Facility profiles"
   ],
-  "results": [
-    {
-      "value": "4",
-      "label": "areas in the main menu"
-    },
-    {
-      "value": "2",
-      "label": "request counts on the dashboard"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    }
-  ],
   "delivered": [
     "Staffing platform UI design",
     "Shift calendar",

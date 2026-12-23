@@ -1,0 +1,100 @@
+{
+  "title": "Runge",
+  "summary": "A clothing store home page that lets the artwork on each piece do the selling.",
+  "category": "E-commerce",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 3.1,
+  "client": "Runge",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Product cards",
+    "Category tiles"
+  ],
+  "cover": "/projects/runge/cover.jpg",
+  "banner": "/projects/runge/banner.jpg",
+  "thumb": "/projects/runge/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Runge puts artwork on knitwear, hoodies and caps. The page had to stay quiet around it and still make buying quick.",
+  "delivered": [
+    "Home page design",
+    "Product cards",
+    "Category tiles"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "The page opens on the live collection with one button. Shipping, returns and delivery time sit in the top bar, where they answer doubts without taking space from the clothes.",
+        "Sale is the only red word in the menu and New has a small dot, so both can be found at a glance."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/runge/cuts.mp4",
+          "poster": "/projects/runge/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "products",
+      "label": "Product cards",
+      "body": [
+        "Each card shows the piece on a flat grey ground so the print reads clearly. Badge, rating, price and Add to Cart are in the same place on every card.",
+        "The old price is crossed out next to the new one, so a shopper does not have to work out the saving. A fourth card is cut off on purpose to show there is more to scroll."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/runge/screen-1.jpg",
+          "alt": "Featured products with badges, ratings and prices",
+          "size": "wide",
+          "ratio": 1.9603
+        }
+      ]
+    },
+    {
+      "id": "browse",
+      "label": "Two ways in",
+      "body": [
+        "After the featured pieces, two large tiles lead to Knitwear and T-shirts. The number beside each name tells the shopper how much there is before they click."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/runge/screen-2.jpg",
+          "alt": "Knitwear and T-shirt category tiles",
+          "size": "wide",
+          "ratio": 1.4726
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "label": "The brand, briefly",
+      "body": [
+        "One short paragraph and two portraits show the clothes worn in real places. It comes after the products, so the story supports the sale and does not delay it."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/runge/screen-3.jpg",
+          "alt": "Brand story with two portraits",
+          "size": "wide",
+          "ratio": 1.8655
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Product cards",
+        "Category tiles",
+        "Email sign-up"
+      ]
+    }
+  ],
+  "timeline": "1.5 weeks"
+}

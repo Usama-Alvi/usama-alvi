@@ -93,20 +93,6 @@
     "Data tables",
     "Billing screens"
   ],
-  "results": [
-    {
-      "value": "3",
-      "label": "headline numbers on the overview"
-    },
-    {
-      "value": "4",
-      "label": "work areas in one menu"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    }
-  ],
   "delivered": [
     "Dashboard UI design",
     "Billing and plans",

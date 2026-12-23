@@ -34,7 +34,6 @@ export default function Process(_: { projects?: Project[] }) {
               >
                 <span className="ph__n">0{i + 1}</span>
                 <span className="ph__name">{s.word}</span>
-                <span className="ph__time">{s.time}</span>
               </button>
             ))}
           </div>

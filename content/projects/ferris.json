@@ -81,20 +81,6 @@
     "Messaging",
     "Rewards"
   ],
-  "results": [
-    {
-      "value": "3",
-      "label": "screens on the cover"
-    },
-    {
-      "value": "9",
-      "label": "more screens shown"
-    },
-    {
-      "value": "1",
-      "label": "walkthrough video"
-    }
-  ],
   "delivered": [
     "Mobile UI design",
     "App screens",

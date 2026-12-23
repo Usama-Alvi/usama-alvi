@@ -1,5 +1,5 @@
 import Hero from "@/components/home/Hero";
-import Bands from "@/components/home/Bands";
+import Strip from "@/components/home/Strip";
 import About from "@/components/home/About";
 import Featured from "@/components/home/Featured";
 import Services from "@/components/home/Services";
@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       <Hero latest={[...all].sort((a, b) => String(b.year).localeCompare(String(a.year)))[0]} projects={all} />
-      <Bands />
+      <Strip />
       <About />
       <Featured projects={featured} total={all.length} />
       <Services projects={all} />

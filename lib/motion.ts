@@ -364,6 +364,7 @@ export function initMotion(): Cleanup {
         cursor.classList.toggle("is-link", link);
         cursor.classList.toggle("is-spot", !link && !!t.closest?.(".sv__card, .gc, .pj__img, .scard, .ph__panel, .work, .ph, .contact"));
         cursor.classList.toggle("is-dark", !!t.closest?.(".work, .ph, .contact, .scard"));
+        cursor.classList.toggle("is-off", !!t.closest?.(".chat")); // no circle over the chat
       }
     });
   }
@@ -564,7 +565,7 @@ export function initMotion(): Cleanup {
     const dots = $$("[data-chat-dot]", chat);
     const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, reduce ? Math.min(ms, 120) : ms));
     const timers: number[] = [];
-    let opened = false, started = false, run = 0, nudges = 0, dismissed = false;
+    let opened = false, started = false, run = 0, dismissed = false;
     try { dismissed = sessionStorage.getItem("chat-dismissed") === "1"; } catch {}
 
     const presence = () => {
@@ -583,7 +584,7 @@ export function initMotion(): Cleanup {
 
     const greet = () => {
       const h = new Date().getHours();
-      return h < 5 ? "Burning the midnight oil" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+      return h < 5 ? "Hi there" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
     };
     const hrefTo = (sel: string, fallback = "#") => document.querySelector<HTMLAnchorElement>(sel)?.getAttribute("href") || fallback;
     const work = () => hrefTo('.header a[href*="work"]');
@@ -591,6 +592,10 @@ export function initMotion(): Cleanup {
     const scroll = () => log.scrollTo({ top: log.scrollHeight, behavior: reduce ? "auto" : "smooth" });
 
     type Act = { label: string; href: string; primary?: boolean };
+    const gmail = (link: string) => {
+      const q = new URL(link).searchParams;
+      return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent(q.get("subject") || "")}&body=${encodeURIComponent(q.get("body") || "")}`;
+    };
     const say = async (text: string, opts: { me?: boolean; actions?: Act[] } = {}) => {
       const my = run;
       if (!opts.me) {
@@ -615,8 +620,13 @@ export function initMotion(): Cleanup {
           const el = document.createElement("a");
           el.className = "chat__chip" + (a.primary ? " is-primary" : "");
           el.style.setProperty("--i", String(i));
-          el.href = a.href;
+          if (a.href.startsWith("mailto:")) {
+            el.href = gmail(a.href);
+            el.target = "_blank";
+            el.rel = "noreferrer";
+          } else el.href = a.href;
           el.textContent = a.label;
+          el.addEventListener("click", (e) => act(a, e));
           row.appendChild(el);
         });
         log.appendChild(row);
@@ -624,16 +634,27 @@ export function initMotion(): Cleanup {
       scroll();
     };
 
+    /* email buttons open a Gmail draft in a new tab, so they work without a mail app.
+       Page buttons get the chat out of the way. */
+    const act = (a: Act, e: Event) => {
+      if (a.href.startsWith("mailto:")) return;
+      close();
+      if (new URL(a.href, location.href).pathname === location.pathname) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      }
+    };
+
     /* what people ask, and the honest, short answer to each */
     type Intent = { re: RegExp; reply: () => [string, Act[]?] };
     const intents: Intent[] = [
-      { re: /\b(hi|hello|hey|salam|assalam)\b/, reply: () => [`${greet()}. Ask me anything about my work or how I run projects.`] },
-      { re: /\b(book|call|meet|meeting|schedule|talk|chat)\b/, reply: () => ["Happy to talk. The quickest way is a short email with your goal and a rough timeline, and I will suggest a time.", [{ label: "Write the email", href: mail("Let's talk", "Hi Usama,\n\nI'd like to book a call about:\n\nWhen works for me:\n"), primary: true }]] },
-      { re: /\b(price|prices|pricing|cost|costs|rate|rates|budget|quote|charge|fee|fees|how much)\b/, reply: () => ["I quote each project after a short chat, not from a price list. Send me the goal, the platform and your deadline, and I will reply with a clear range.", [{ label: "Ask for a quote", href: mail("Quote request", "Hi Usama,\n\nProject:\nPlatform:\nDeadline:\nBudget range:\n"), primary: true }]] },
-      { re: /how (fast|long|soon)|\b(timeline|deadline|available|availability|turnaround|weeks|start)\b/, reply: () => ["Most projects take 8 to 14 weeks from discovery to handoff. Share your deadline and I will tell you straight away if it fits.", [{ label: "Share my deadline", href: mail("Timeline check", "Hi Usama,\n\nMy deadline:\nWhat I need:\n"), primary: true }, { label: "See the process", href: "#process" }]] },
-      { re: /\b(ux|audit|research|usability|interviews?)\b/, reply: () => ["UX research is part of most projects: interviews, usability tests and audits that replace guesswork with evidence.", [{ label: "Full portfolio", href: work(), primary: true }]] },
-      { re: /\b(mobile|apps?|ios|android)\b/, reply: () => ["My recent work is mostly web apps and responsive websites, and I design them to work on a phone first. Nurse Bridge (healthcare staffing) and Career Trail (learning) are close examples.", [{ label: "See Nurse Bridge", href: hrefTo('a[href*="nurse-bridge"]', work()) }, { label: "See Career Trail", href: hrefTo('a[href*="career-trail"]', work()) }]] },
-      { re: /\b(website|websites|landing|redesign|revamp)\b/, reply: () => ["Websites and redesigns are part of what I do: clearer structure first, then the visual refresh. Send me the link and what is not working, and I will tell you where I would start.", [{ label: "Send my site", href: mail("Website or redesign", "Hi Usama,\n\nMy site:\nWhat is not working:\n"), primary: true }]] },
+      { re: /\b(hi|hello|hey|salam|assalam)\b/, reply: () => [`${greet()}. Tap a question below to get started.`] },
+      { re: /\b(book|call|meet|meeting|schedule|talk|chat)\b/, reply: () => ["I'd love to chat. Send me a short note about your goal and timing, and I'll suggest a time.", [{ label: "Email me", href: mail("Let's talk", "Hi Usama,\n\nI'd like to book a call about:\n\nWhen works for me:\n"), primary: true }]] },
+      { re: /\b(price|prices|pricing|cost|costs|rate|rates|budget|quote|charge|fee|fees|how much)\b/, reply: () => ["It depends on the project, so there's no fixed price list. Tell me your goal, platform and deadline, and I'll send you a clear range.", [{ label: "Email for a quote", href: mail("Quote request", "Hi Usama,\n\nProject:\nPlatform:\nDeadline:\nBudget range:\n"), primary: true }]] },
+      { re: /how (fast|long|soon)|\b(timeline|deadline|available|availability|turnaround|weeks|start)\b/, reply: () => ["A landing page usually takes one to three weeks, and a full product two to three months. Got a date in mind? Send it and I'll tell you if it fits.", [{ label: "Email my deadline", href: mail("Timeline check", "Hi Usama,\n\nMy deadline:\nWhat I need:\n"), primary: true }]] },
+      { re: /\b(ux|audit|research|usability|interviews?)\b/, reply: () => ["Yes. I talk to users, test screens and review what you have, so decisions come from evidence, not guesswork.", [{ label: "See my work", href: work(), primary: true }]] },
+      { re: /\b(mobile|apps?|ios|android)\b/, reply: () => ["Yes, I design apps for iOS and Android. Sparko and Ferris are two good ones to look at.", [{ label: "See Sparko", href: "/work/sparko" }, { label: "See Ferris", href: "/work/ferris" }]] },
+      { re: /\b(website|websites|landing|redesign|revamp)\b/, reply: () => ["Yes. I fix the structure first, then refresh the look. Send me your link and what isn't working, and I'll tell you where I'd start.", [{ label: "Email my link", href: mail("Website or redesign", "Hi Usama,\n\nMy site:\nWhat is not working:\n"), primary: true }]] },
       { re: /\b(dashboards?|saas|platform|data|analytics)\b/, reply: () => ["Dashboards and web platforms are a big part of my work: security, fintech, health, real estate and more. Trustguid and Deviant.io show data-heavy dashboards best.", [{ label: "See TrustGuid", href: hrefTo('a[href*="trustguid"]', work()) }, { label: "See Deviant.io", href: hrefTo('a[href*="deviant-io"]', work()) }]] },
       { re: /\b(design systems?|tokens|components|library)\b/, reply: () => ["Every project here is built on a consistent set of components, so screens stay coherent as a product grows. Botics, a robotics marketplace, is a good example.", [{ label: "See Botics", href: hrefTo('a[href*="botics"]', work()) }]] },
       { re: /\b(work|portfolio|projects?|examples?|show|case stud\w*)\b/, reply: () => ["Here is the full portfolio. Each case study is short: the problem, the solution, the result and the UI.", [{ label: "Open the portfolio", href: work(), primary: true }]] },
@@ -645,7 +666,7 @@ export function initMotion(): Cleanup {
       const s = q.toLowerCase();
       const hit = intents.find((i) => i.re.test(s));
       if (hit) return hit.reply();
-      return ["That one needs a proper answer. Send it over and I will reply by email.", [{ label: "Send my question", href: mail("A question", `Hi Usama,\n\n${q}\n`), primary: true }]] as [string, Act[]];
+      return ["That one needs a proper answer. Email it to me and I'll get back to you.", [{ label: "Email my question", href: mail("A question", `Hi Usama,\n\n${q}\n`), primary: true }]] as [string, Act[]];
     };
 
     const ask = async (text: string) => {
@@ -658,7 +679,9 @@ export function initMotion(): Cleanup {
       await say(reply, { actions });
     };
 
-    ["Book a call", "Pricing", "UX audit", "Mobile apps", "How fast can you start?", "See your work"].forEach((label) => {
+    chips.replaceChildren(); // this setup runs again on page changes: start clean, no doubles
+    log.replaceChildren();
+    ["How much does it cost?", "How soon can you start?", "Can you design a mobile app?", "Can you check my UX?", "Show me your work", "Book a call"].forEach((label) => {
       const b = document.createElement("button");
       b.type = "button";
       b.className = "chat__chip";
@@ -672,19 +695,6 @@ export function initMotion(): Cleanup {
     on(window, "scroll", reveal, { passive: true });
     reveal();
 
-    const showNudge = async (text: string) => {
-      if (opened || dismissed || nudges >= 3 || !nudge.hidden || !chat.classList.contains("is-shown")) return;
-      nudges++;
-      nudge.hidden = false;
-      nudge.classList.remove("is-text");
-      nudgeText.textContent = "";
-      requestAnimationFrame(() => nudge.classList.add("is-in"));
-      await wait(1100);
-      if (opened) return;
-      nudgeText.textContent = text;
-      nudge.classList.add("is-text");
-      timers.push(window.setTimeout(hideNudge, 9000));
-    };
     const hideNudge = () => { nudge.classList.remove("is-in", "is-text"); window.setTimeout(() => { nudge.hidden = true; }, 350); };
 
     const open = async () => {
@@ -697,9 +707,9 @@ export function initMotion(): Cleanup {
       if (!started) {
         started = true;
         const my = ++run;
-        await say(`${greet()}. I am Usama, a senior UI/UX designer.`);
+        await say(`${greet()}! I'm Usama, a senior UI/UX designer.`);
         if (my !== run) return;
-        await say("Ask me anything about my work or how I run projects, or pick a topic below.");
+        await say("What would you like to know? Just tap a question below.");
       }
     };
     const close = () => {
@@ -719,31 +729,6 @@ export function initMotion(): Cleanup {
     on(nudge, "click", (e: Event) => { if (!(e.target as HTMLElement).closest("[data-chat-dismiss]")) open(); });
     on(document, "keydown", (e: KeyboardEvent) => { if (e.key === "Escape" && opened) close(); });
 
-    /* section-aware lines, like someone watching over your shoulder */
-    const lines: [string, string][] = [
-      ["#work", "That is a selection of my favourite builds. Ask me about any of them."],
-      [".sv", "Not sure which service fits? I can point you in the right direction."],
-      [".ph", "Curious how a project actually runs? I can walk you through it."],
-    ];
-    if ("IntersectionObserver" in window) {
-      const seen = new Set<string>();
-      const io = new IntersectionObserver((es) => es.forEach((e) => {
-        if (!e.isIntersecting) return;
-        const key = (e.target as HTMLElement).dataset.chatKey || "";
-        if (seen.has(key)) return;
-        seen.add(key);
-        const line = lines.find((l) => l[0] === key)?.[1];
-        if (line) showNudge(line);
-      }), { threshold: 0.15 });
-      lines.forEach(([sel]) => {
-        const el = document.querySelector<HTMLElement>(sel);
-        if (el) { el.dataset.chatKey = sel; io.observe(el); }
-      });
-      cleanups.push(() => io.disconnect());
-    }
-    if (document.querySelector("[data-hero]") && !navigator.webdriver) {
-      timers.push(window.setTimeout(() => showNudge(`${greet()}. Anything I can help you find?`), 7000));
-    }
     cleanups.push(() => timers.forEach((x) => clearTimeout(x)));
   }
 

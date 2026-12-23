@@ -1,0 +1,106 @@
+{
+  "title": "Blushberry",
+  "summary": "A magnetic lash store that shows how to put them on before it asks you to buy.",
+  "category": "E-commerce",
+  "year": "2021",
+  "theme": "light",
+  "featured": false,
+  "order": 3.7,
+  "client": "Blushberry",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Product page",
+    "Catalogue page"
+  ],
+  "cover": "/projects/blushberry/cover.jpg",
+  "banner": "/projects/blushberry/banner.jpg",
+  "thumb": "/projects/blushberry/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "The main doubt about magnetic lashes is whether a beginner can use them. Three photos settle that near the top of the page.",
+  "delivered": [
+    "Home page design",
+    "Product page",
+    "Catalogue page"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "The offer and real customers come first, followed by four guarantees in one strip. The colours come from the product box, so the pack and the site feel like one brand."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/blushberry/cuts.mp4",
+          "poster": "/projects/blushberry/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "label": "Line, magnetize, slay",
+      "body": [
+        "Three close-ups of the same eye show each stage with two words. It teaches more than a paragraph and takes a few seconds."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/blushberry/screen-1.jpg",
+          "alt": "Three steps shown on the same eye",
+          "size": "wide",
+          "ratio": 1.9495
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "label": "The product page",
+      "body": [
+        "Beside the photos are price, stock, Add to Cart, instalments and a 14-day risk-free trial, which removes the fear of choosing the wrong style.",
+        "Eyeliner, scissors and tweezers can be added right there, without leaving the page."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/blushberry/screen-2.jpg",
+          "alt": "Product page with trial promise and add-ons",
+          "size": "wide",
+          "ratio": 1.2115
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "label": "Details without the wall of text",
+      "body": [
+        "Benefits, ingredients, guarantee and shipping are tabs down the side. A shopper opens the one they care about."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/blushberry/screen-3.jpg",
+          "alt": "Product detail tabs and benefits",
+          "size": "wide",
+          "ratio": 1.1762
+        },
+        {
+          "type": "image",
+          "src": "/projects/blushberry/screen-4.jpg",
+          "alt": "Categories and best sellers",
+          "size": "wide",
+          "ratio": 1.4486
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Product page",
+        "Catalogue",
+        "FAQ"
+      ]
+    }
+  ],
+  "timeline": "3 weeks"
+}

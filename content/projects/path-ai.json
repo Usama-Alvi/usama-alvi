@@ -93,20 +93,6 @@
     "AI chat interface",
     "Pricing screens"
   ],
-  "results": [
-    {
-      "value": "4",
-      "label": "tools in one assistant"
-    },
-    {
-      "value": "3",
-      "label": "pricing plans designed"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    }
-  ],
   "delivered": [
     "Web app UI design",
     "Component library",

@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import type { Block } from "@/lib/projects";
 import { pad } from "@/lib/projects";
 import Media from "./Media";
+import Switcher from "./Switcher";
 import { Spark, Tag, Words } from "./Text";
 
 /** Pick black or white text for a swatch background. */
@@ -128,6 +129,8 @@ export default function Blocks({ blocks, start = 2 }: { blocks: Block[]; start?:
                 </div>
               </section>
             );
+          case "switch":
+            return <Switcher key={i} items={b.items} ratio={b.ratio} />;
           case "video":
             return (
               <figure className="blk vstage" key={i}>

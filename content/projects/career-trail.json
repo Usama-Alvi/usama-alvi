@@ -93,20 +93,6 @@
     "Scheduling views",
     "Assessment flow"
   ],
-  "results": [
-    {
-      "value": "3",
-      "label": "live sessions on the bootcamp page"
-    },
-    {
-      "value": "5",
-      "label": "areas in the main menu"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    }
-  ],
   "delivered": [
     "Learning platform UI design",
     "Schedule and mock interviews",

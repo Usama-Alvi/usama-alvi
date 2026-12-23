@@ -1,0 +1,99 @@
+{
+  "title": "Tiare Hawaii",
+  "summary": "A beachwear store that sorts dresses by the moment you are shopping for.",
+  "category": "E-commerce",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 3.2,
+  "client": "Tiare Hawaii",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Category grid",
+    "Review and question sections"
+  ],
+  "cover": "/projects/tiare-hawaii/cover.jpg",
+  "banner": "/projects/tiare-hawaii/banner.jpg",
+  "thumb": "/projects/tiare-hawaii/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Someone buying a dress usually has an occasion in mind: a wedding, a holiday, a baby shower. The page is built around that.",
+  "delivered": [
+    "Home page design",
+    "Category grid",
+    "Review and question sections"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "A wide photo sets the holiday mood, with the headline on the calm side of the image so it stays readable.",
+        "Search sits in the middle of the header, because a returning customer often knows the dress they want."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/tiare-hawaii/cuts.mp4",
+          "poster": "/projects/tiare-hawaii/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "label": "What the fabric is like",
+      "body": [
+        "You cannot touch a dress online. Six short points say how it feels and fits, including one size fits all, next to a photo that shows the drape."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/tiare-hawaii/screen-1.jpg",
+          "alt": "Product qualities beside a photo of a blue dress",
+          "size": "wide",
+          "ratio": 1.7515
+        }
+      ]
+    },
+    {
+      "id": "occasions",
+      "label": "Shop by occasion",
+      "body": [
+        "New Arrivals, Bridal, Mom and Mini, Best Sellers, Maternity and Naturals each get a full photo tile. It is faster to point at a picture of your occasion than to open menus and filters."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/tiare-hawaii/screen-2.jpg",
+          "alt": "Six category tiles for different occasions",
+          "size": "inset",
+          "ratio": 0.7587
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "label": "Fit doubts, answered",
+      "body": [
+        "Reviews marked Verified talk about real fit, such as wearing a dress at 24 weeks pregnant. The sizing question is already open below them, which is where most hesitation happens."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/tiare-hawaii/screen-3.jpg",
+          "alt": "Customer reviews and frequently asked questions",
+          "size": "wide",
+          "ratio": 1.1715
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Category grid",
+        "Reviews",
+        "FAQ"
+      ]
+    }
+  ],
+  "timeline": "2 weeks"
+}

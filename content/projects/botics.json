@@ -93,20 +93,6 @@
     "Product configurator",
     "Checkout and orders"
   ],
-  "results": [
-    {
-      "value": "4",
-      "label": "steps in the robot configurator"
-    },
-    {
-      "value": "4",
-      "label": "order numbers on the dashboard"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    }
-  ],
   "delivered": [
     "Marketplace UI design",
     "Configurator flow",

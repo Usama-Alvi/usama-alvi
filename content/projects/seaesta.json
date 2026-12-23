@@ -1,0 +1,99 @@
+{
+  "title": "Seaesta Swimwear",
+  "summary": "A family swimwear store that helps parents get the size right the first time.",
+  "category": "E-commerce",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 3.4,
+  "client": "Seaesta Swimwear",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Fit guide",
+    "Category and collaboration tiles"
+  ],
+  "cover": "/projects/seaesta/cover.jpg",
+  "banner": "/projects/seaesta/banner.jpg",
+  "thumb": "/projects/seaesta/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Parents buy swimwear for children who are not in the room with a tape measure. Sizing was the part of this page I treated most carefully.",
+  "delivered": [
+    "Home page design",
+    "Fit guide",
+    "Category and collaboration tiles"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "The opening photo shows the product where it is used. Below it are the four reasons this brand is different, press names and photos of real families."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/seaesta/cuts.mp4",
+          "poster": "/projects/seaesta/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "fit",
+      "label": "The fit guide",
+      "body": [
+        "Tabs switch between one piece, two piece and long sleeve. A labelled drawing shows exactly where each measurement is taken, and the table beside it uses the same letters.",
+        "It sits on the home page, not inside a help link, so a parent can check before falling for a print. Getting the size right also means fewer parcels sent back."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/seaesta/screen-2.jpg",
+          "alt": "Fit guide with a labelled swimsuit and size table",
+          "size": "wide",
+          "ratio": 1.5038
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "label": "Ways to shop",
+      "body": [
+        "Boys and Girls are two equal tiles. The collaboration prints get the same treatment just below, so fans of a character can go straight there."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/seaesta/screen-3.jpg",
+          "alt": "Boys, girls and collaboration tiles",
+          "size": "inset",
+          "ratio": 0.8354
+        }
+      ]
+    },
+    {
+      "id": "values",
+      "label": "Why this brand",
+      "body": [
+        "Recycled fabrics, mum-founded, made to be handed down and designed with local artists. Four points, one photo, one button."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/seaesta/screen-1.jpg",
+          "alt": "Four brand qualities beside a family photo",
+          "size": "wide",
+          "ratio": 1.7689
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Fit guide",
+        "Category tiles",
+        "FAQ"
+      ]
+    }
+  ],
+  "timeline": "2 weeks"
+}

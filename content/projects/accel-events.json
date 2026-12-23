@@ -93,20 +93,6 @@
     "Live session layouts",
     "Networking screens"
   ],
-  "results": [
-    {
-      "value": "6",
-      "label": "areas in the main menu"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    },
-    {
-      "value": "1",
-      "label": "hub for the whole event"
-    }
-  ],
   "delivered": [
     "Event hub UI design",
     "Live stream layout",

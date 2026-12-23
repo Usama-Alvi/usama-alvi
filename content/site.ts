@@ -79,7 +79,6 @@ export const site = {
   process: [
     {
       word: "Discover",
-      time: "Week 1",
       line: "First, I learn who it is for and what is really going wrong.",
       output: "A clear problem statement and research summary",
       steps: [
@@ -90,7 +89,6 @@ export const site = {
     },
     {
       word: "Define",
-      time: "Week 1–2",
       line: "Next, I turn what I learned into a clear plan.",
       output: "User flows, site map and success metrics",
       steps: [
@@ -101,7 +99,6 @@ export const site = {
     },
     {
       word: "Design",
-      time: "Week 2–5",
       line: "Then I design screens you can click through and test.",
       output: "Clickable prototype and a UI kit",
       steps: [
@@ -112,7 +109,6 @@ export const site = {
     },
     {
       word: "Deliver",
-      time: "Ongoing",
       line: "Finally, I stay with the team until it ships, and after.",
       output: "Dev-ready files and a polished launch",
       steps: [
@@ -135,7 +131,7 @@ export const site = {
     /** the 8 icon tiles (names must match an icon in components/home/industryIcons.tsx) */
     industries: ["Fintech", "Health", "E-commerce", "Real estate", "Education", "SaaS"], // ← replace
     /** a few other domains you have really worked in: shown in one plain sentence */
-    moreIndustries: ["logistics", "travel", "media"], // ← replace (shown as a plain sentence, keep it to a few honest ones)
+    moreIndustries: ["AI", "security", "logistics", "travel", "media"], // ← replace (shown as a plain sentence, keep it to a few honest ones)
     status: "Open to full-time roles and freelance projects",
     reply: "Usually replies within 24 hours",
   },

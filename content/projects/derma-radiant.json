@@ -17,20 +17,6 @@
   "banner": "/projects/derma-radiant/banner.jpg",
   "coverRatio": 1.9025,
   "intro": "Derma Radiant is a skincare brand with three products and a monthly beauty box. The page had to show what each product does, why the ingredients can be trusted and how subscribing works.",
-  "results": [
-    {
-      "value": "1",
-      "label": "week from brief to delivery"
-    },
-    {
-      "value": "3",
-      "label": "products, one clear range"
-    },
-    {
-      "value": "3",
-      "label": "subscription plans, side by side"
-    }
-  ],
   "delivered": [
     "Storefront design",
     "Product range",

@@ -18,20 +18,6 @@
   "banner": "/projects/top-shelf/banner.jpg",
   "coverRatio": 1.6231,
   "intro": "Top Shelf is an online store with many products, clear shipping promises and customers who like to bring friends. I designed three connected pages and kept each one focused on the next step.",
-  "results": [
-    {
-      "value": "3",
-      "label": "pages designed as one system"
-    },
-    {
-      "value": "4",
-      "label": "steps from sign-up to delivery"
-    },
-    {
-      "value": "4",
-      "label": "ways to share a referral"
-    }
-  ],
   "delivered": [
     "Landing page",
     "Product page with a referral tab",

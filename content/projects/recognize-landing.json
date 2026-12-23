@@ -15,20 +15,6 @@
   ],
   "problem": "Recognize offers care that is easy to doubt and hard to explain. Visitors needed to feel safe before they would ask for anything.",
   "solution": "A calm, spacious page that builds trust first, explains the care in three clear steps, and leads to one simple action: the guide.",
-  "results": [
-    {
-      "value": "1",
-      "label": "week from brief to delivery"
-    },
-    {
-      "value": "11",
-      "label": "sections, each with one job"
-    },
-    {
-      "value": "8",
-      "label": "screen sizes tested"
-    }
-  ],
   "delivered": [
     "Landing page design",
     "Mobile and desktop layouts",

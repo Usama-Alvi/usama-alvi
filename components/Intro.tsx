@@ -6,10 +6,11 @@ import { LOGO_PIECES } from "@/lib/logo";
 /*
  * Opening animation: a solid screen with the logo cut out of it (the page shows through).
  * The four pieces of the logo fly together on their own, brand-coloured
- * colour then fills the joined logo from the bottom up, and it zooms until it becomes the page. Plays once per visit.
+ * colour then fills the joined logo from the bottom up, and it zooms until it becomes the page. Plays once per visit; a click, tap or key press skips it.
  */
 const MID = { x: 259, y: 242.5 }; // optical centre of the artwork
-const INK = { x: 417, y: 222, half: 54 }; // a solid spot the zoom flies into
+// the zoom flies straight into MID: it sits on the solid middle stem of the mark, this far from its nearest edge
+const STEM_HALF = 39;
 const WIDTH = 478;
 /* where each piece starts from, and when (share of the load) */
 const PIECES = [
@@ -19,10 +20,10 @@ const PIECES = [
   { x: 120, y: -130, at: 0.46 }, // square
 ];
 
-const LOAD = 2600; // pieces join
-const FILL = 1400; // colour rises inside the joined logo
-const HOLD = 1700; // fill, then a short rest before the zoom
-const ZOOM = 1900; // fly through the mark
+const LOAD = 1200; // pieces join
+const FILL = 650; // colour rises inside the joined logo
+const HOLD = 800; // fill, then a short rest before the zoom
+const ZOOM = 1000; // fly through the mark
 
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const ease = (v: number) => v * v * v * (v * (v * 6 - 15) + 10); // slow start, slow landing
@@ -70,13 +71,11 @@ export default function Intro() {
       const w = window.innerWidth;
       const h = window.innerHeight;
       const from = Math.min(w * 0.382, 300) / WIDTH;
-      const to = (Math.hypot(w, h) / 2 / INK.half) * 1.25;
+      const to = (Math.hypot(w, h) / 2 / STEM_HALF) * 1.15;
       // eased on an exponential scale: the camera starts gently, travels, then settles
       const scale = from * Math.pow(to / from, ease(z));
-      const aim = ease(clamp(z * 1.8));
-      const x = MID.x + (INK.x - MID.x) * aim;
-      const y = MID.y + (INK.y - MID.y) * aim;
-      const move = `scale(${scale}) translate(${-x} ${-y})`;
+      // the mark never slides sideways while it grows: the same point stays at the centre of the screen
+      const move = `scale(${scale}) translate(${-MID.x} ${-MID.y})`;
       hole.current?.setAttribute("transform", move);
       fill.current?.setAttribute("transform", move);
       // plain flat fill: the clip window rises from the foot of the logo to its top
@@ -92,7 +91,17 @@ export default function Intro() {
       else finish();
     };
     raf = requestAnimationFrame(tick);
+    // anyone in a hurry can skip it
+    const skip = () => {
+      cancelAnimationFrame(raf);
+      finish();
+    };
+    const el = root.current;
+    el?.addEventListener("click", skip);
+    window.addEventListener("keydown", skip, { once: true });
     return () => {
+      el?.removeEventListener("click", skip);
+      window.removeEventListener("keydown", skip);
       cancelAnimationFrame(raf);
       html.classList.remove("intro-on");
     };

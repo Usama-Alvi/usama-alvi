@@ -11,6 +11,8 @@ export type Block =
   | { type: "steps"; label?: string; title?: string; items: { title: string; body: string }[] }
   | { type: "palette"; label?: string; title?: string; colors: { hex: string; name?: string }[] }
   | { type: "video"; src: string; poster?: string; caption?: string }
+  /** the same section for different audiences, chosen with tabs */
+  | { type: "switch"; ratio: number; items: { label: string; src: string; alt?: string }[] }
   /** the research behind the work: a few hard facts + what they taught you */
   | { type: "research"; label?: string; title?: string; facts: { value: string; label: string }[]; insights: { title: string; body: string; quote?: string }[] }
   /** before / after with a drag handle */

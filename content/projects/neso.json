@@ -1,0 +1,154 @@
+{
+  "title": "Neso",
+  "summary": "Three landing pages for a shade tent brand, built on one layout that changes with the place you use the tent.",
+  "category": "E-commerce",
+  "year": "2024",
+  "theme": "light",
+  "featured": false,
+  "order": 3.0,
+  "client": "Neso",
+  "platform": "Web",
+  "services": [
+    "Beach tent landing page",
+    "Sideline series landing page",
+    "Party tent landing page"
+  ],
+  "cover": "/projects/neso/cover.jpg",
+  "banner": "/projects/neso/banner.jpg",
+  "thumb": "/projects/neso/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "A family on the sand, a parent at a football match and a group in the park all want shade, but not for the same reason. I designed one page layout and tuned it for each of them.",
+  "delivered": [
+    "Beach tent landing page",
+    "Sideline series landing page",
+    "Party tent landing page"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "One layout, three visitors",
+      "body": [
+        "Pick a tent below. The page keeps its shape, and the photo, headline and reason to buy change.",
+        "I did this on purpose. A shopper who knows one Neso page can read the others without learning anything new, and the brand only has one layout to keep up to date.",
+        "Each headline names the problem that visitor already has: umbrellas at the beach, clunky canopies on the field, hard-to-carry pop-up gazebos in the park."
+      ],
+      "media": [
+        {
+          "type": "switch",
+          "ratio": 1.7183,
+          "items": [
+            {
+              "label": "Beach",
+              "src": "/projects/neso/hero-beach.jpg",
+              "alt": "Beach tent page opening with people on the sand"
+            },
+            {
+              "label": "Sideline",
+              "src": "/projects/neso/hero-side.jpg",
+              "alt": "Sideline page opening with spectators at a sports field"
+            },
+            {
+              "label": "Party tent",
+              "src": "/projects/neso/hero-tent.jpg",
+              "alt": "Party tent page opening with a yoga class on grass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "label": "The reasons to buy",
+      "body": [
+        "Four short points sit beside a real photo, so the answer to “will this work for me?” comes before any price.",
+        "Three points stay the same: light to carry, UPF 50+ and water resistant. The fourth changes. Beach and sideline buyers hear that it packs into a suitcase. Party tent buyers hear that it gives three times the shade, because that is why they want the bigger one."
+      ],
+      "media": [
+        {
+          "type": "switch",
+          "ratio": 1.9777,
+          "items": [
+            {
+              "label": "Beach",
+              "src": "/projects/neso/feat-beach.jpg",
+              "alt": "Beach tent features"
+            },
+            {
+              "label": "Sideline",
+              "src": "/projects/neso/feat-side.jpg",
+              "alt": "Sideline tent features"
+            },
+            {
+              "label": "Party tent",
+              "src": "/projects/neso/feat-tent.jpg",
+              "alt": "Party tent features"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "label": "Set-up that fits the ground",
+      "body": [
+        "The biggest doubt with any tent is putting it up, so each page shows it in four pictures and four short lines.",
+        "Step two is not copied across. On sand you fill the anchor bags. On grass you twist in a stake. A shopper only sees the step they will really do."
+      ],
+      "media": [
+        {
+          "type": "switch",
+          "ratio": 2.466,
+          "items": [
+            {
+              "label": "Beach",
+              "src": "/projects/neso/setup-beach.jpg",
+              "alt": "Beach set-up: fill the bags with sand or rocks"
+            },
+            {
+              "label": "Sideline",
+              "src": "/projects/neso/setup-side.jpg",
+              "alt": "Sideline set-up: twist the stake into the ground"
+            },
+            {
+              "label": "Party tent",
+              "src": "/projects/neso/setup-tent.jpg",
+              "alt": "Party tent set-up: twist the stake into the ground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sizes",
+      "label": "Choosing a size",
+      "body": [
+        "Where there is more than one size, a table lines them up on the same rows: shade, pole height, bag size, weight and how many people fit. Each column ends in its own Shop Now button.",
+        "Beach has three sizes and Sideline has two. The party tent comes in one size, so its page skips the table instead of showing an empty choice."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/neso/sizes-beach.jpg",
+          "alt": "Comparison of the three beach tent sizes",
+          "size": "wide",
+          "ratio": 1.6339
+        },
+        {
+          "type": "image",
+          "src": "/projects/neso/sizes-side.jpg",
+          "alt": "Comparison of the two sideline tent sizes",
+          "size": "wide",
+          "ratio": 1.6093
+        }
+      ],
+      "chips": [
+        "Landing pages",
+        "Comparison table",
+        "Set-up guide",
+        "Reviews"
+      ]
+    }
+  ],
+  "timeline": "3 weeks"
+}

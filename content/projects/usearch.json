@@ -93,20 +93,6 @@
     "Map and search feed",
     "Filters and onboarding"
   ],
-  "results": [
-    {
-      "value": "3",
-      "label": "ways to explore: map, feed and filters"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    },
-    {
-      "value": "1",
-      "label": "search feed for news and deals"
-    }
-  ],
   "delivered": [
     "Research tool UI design",
     "Map and filters",

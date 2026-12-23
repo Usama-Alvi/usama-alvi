@@ -1,0 +1,98 @@
+{
+  "title": "The Present",
+  "summary": "A store for art clocks that turn once a day, once a moon or once a year.",
+  "category": "E-commerce",
+  "year": "2023",
+  "theme": "light",
+  "featured": false,
+  "order": 3.3,
+  "client": "The Present",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Product sections",
+    "Specification panel"
+  ],
+  "cover": "/projects/the-present/cover.jpg",
+  "banner": "/projects/the-present/banner.jpg",
+  "thumb": "/projects/the-present/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "These clocks do not tell the usual time, so the page has to explain the idea before it asks anyone to pay for it.",
+  "delivered": [
+    "Home page design",
+    "Product sections",
+    "Specification panel"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "The three clocks hang together on a soft wall with one sentence above them. There is no discount and no noise, because these are bought like artwork.",
+        "The story and the press logos follow, then a film, then owners in their own words."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/the-present/cuts.mp4",
+          "poster": "/projects/the-present/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "rhythms",
+      "label": "One section per rhythm",
+      "body": [
+        "Year, Moon and Day each get a large photo on black and two or three lines that say how long one turn takes. The layout flips side each time, so three similar objects never blur into one."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/the-present/screen-1.jpg",
+          "alt": "Present Year, Moon and Day sections",
+          "size": "inset",
+          "ratio": 0.6976
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "label": "Why it costs what it does",
+      "body": [
+        "An exploded view and a list of parts show where it is made and what is inside. For a high price, showing the work is more convincing than adjectives."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/the-present/screen-2.jpg",
+          "alt": "How and where the clock is made, with technical details",
+          "size": "wide",
+          "ratio": 1.3757
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "label": "Choosing a build",
+      "body": [
+        "Three cards put price, diameter, depth and weight in the same order, so the difference between them takes a few seconds to see."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/the-present/screen-3.jpg",
+          "alt": "Three builds with prices and sizes",
+          "size": "wide",
+          "ratio": 2.0159
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Product storytelling",
+        "Specifications"
+      ]
+    }
+  ],
+  "timeline": "2 weeks"
+}

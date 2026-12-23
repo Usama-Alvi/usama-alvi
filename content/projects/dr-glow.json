@@ -1,0 +1,105 @@
+{
+  "title": "Dr.Glow",
+  "summary": "A skincare store with a home page to browse and a product page that answers questions before the cart.",
+  "category": "E-commerce",
+  "year": "2022",
+  "theme": "light",
+  "featured": false,
+  "order": 3.6,
+  "client": "Dr.Glow",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Product page",
+    "Blog layout"
+  ],
+  "cover": "/projects/dr-glow/cover.jpg",
+  "banner": "/projects/dr-glow/banner.jpg",
+  "thumb": "/projects/dr-glow/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Skincare buyers are careful. They want to know what it does, what is in it and who else it worked for, in that order.",
+  "delivered": [
+    "Home page design",
+    "Product page",
+    "Blog layout"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "It opens on one skin concern in plain words, then products, then two large offers for lips and firmness. A calm lilac and navy keep it from looking like a discount shop."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/dr-glow/cuts.mp4",
+          "poster": "/projects/dr-glow/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "browse",
+      "label": "Product cards",
+      "body": [
+        "The bottle sits on a different soft colour in each card, with a one-line benefit, star rating and a button that already shows the price."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/dr-glow/screen-1.jpg",
+          "alt": "Product cards with ratings and prices",
+          "size": "wide",
+          "ratio": 1.7831
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "label": "The product page",
+      "body": [
+        "A customer quote sits right above the name. Four ticked uses, price, Add to Cart and the free shipping line are all visible together, so no one has to scroll to decide."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/dr-glow/screen-2.jpg",
+          "alt": "Product page with quote, benefits and add to cart",
+          "size": "wide",
+          "ratio": 1.4605
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "label": "Ingredients and kits",
+      "body": [
+        "The full ingredient list is printed, and the key ones are explained with a drawing each. Kits come at the end, when the shopper already trusts the single product."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/dr-glow/screen-3.jpg",
+          "alt": "Ingredient list and key ingredients",
+          "size": "wide",
+          "ratio": 1.9179
+        },
+        {
+          "type": "image",
+          "src": "/projects/dr-glow/screen-4.jpg",
+          "alt": "Kits frequently bought together",
+          "size": "wide",
+          "ratio": 1.8974
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Product page",
+        "Reviews",
+        "Blog"
+      ]
+    }
+  ],
+  "timeline": "3 weeks"
+}

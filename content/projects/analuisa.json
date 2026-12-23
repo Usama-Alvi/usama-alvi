@@ -1,0 +1,99 @@
+{
+  "title": "Analuisa",
+  "summary": "A jewellery store where the pieces and the people wearing them fill the page.",
+  "category": "E-commerce",
+  "year": "2020",
+  "theme": "light",
+  "featured": false,
+  "order": 3.8,
+  "client": "Analuisa",
+  "platform": "Web",
+  "services": [
+    "Home page design",
+    "Product listing",
+    "Product page"
+  ],
+  "cover": "/projects/analuisa/cover.jpg",
+  "banner": "/projects/analuisa/banner.jpg",
+  "thumb": "/projects/analuisa/thumb.jpg",
+  "coverRatio": 1.6667,
+  "intro": "Jewellery is judged on how it looks worn. I kept the layout plain and let large photography carry it.",
+  "delivered": [
+    "Home page design",
+    "Product listing",
+    "Product page"
+  ],
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "The home page",
+      "body": [
+        "One line, Conscious Luxury, over a split photo of the pieces worn and close up. Shipping, quality, reviews and fair pricing follow in one quiet strip."
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "/projects/analuisa/cuts.mp4",
+          "poster": "/projects/analuisa/cuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "browse",
+      "label": "Browsing by type",
+      "body": [
+        "Large square photos on the same cream ground make chains and earrings easy to compare. The next tile peeks in from the edge to invite a swipe."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/analuisa/screen-1.jpg",
+          "alt": "Browse new arrivals, earrings and necklaces",
+          "size": "wide",
+          "ratio": 1.8104
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "label": "The product page",
+      "body": [
+        "Photos run down the left: the ring alone, then on a hand. Price, size, the button and materials stay together on the right.",
+        "Sold-out sizes are crossed through and the button turns into Notify Me, so a shopper is not left at a dead end."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/analuisa/screen-2.jpg",
+          "alt": "Ring product page with sizes and details",
+          "size": "inset",
+          "ratio": 0.9673
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "label": "The carbon promise",
+      "body": [
+        "The sustainability message gets its own full-width moment with one button, instead of being hidden in the footer."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/analuisa/screen-3.jpg",
+          "alt": "Carbon neutral section with a gold ring",
+          "size": "wide",
+          "ratio": 1.8814
+        }
+      ],
+      "chips": [
+        "Home page",
+        "Listing page",
+        "Product page",
+        "Reviews"
+      ]
+    }
+  ],
+  "timeline": "3 weeks"
+}

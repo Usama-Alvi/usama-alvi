@@ -10,8 +10,8 @@ function Face() {
 }
 
 /**
- * Centred "ask me anything" launcher. Opens a conversation panel with quick topics and a
- * free-text box. Answers are scripted from the site (no backend): everything ends on a
+ * Centred "Ask Usama" launcher. Opens a conversation panel where visitors tap a ready-made
+ * question (there is no text box). Answers are scripted from the site (no backend): everything ends on a
  * link or a pre-filled email. Logic lives in lib/motion.ts ([data-chat]).
  */
 export default function Concierge() {
@@ -47,7 +47,7 @@ export default function Concierge() {
         </header>
         <div className="chat__log" data-chat-log aria-live="polite" />
         <div className="chat__chips" data-chat-chips />
-        <p className="chat__note">Quick answers from this site. Anything bigger, I reply by email.</p>
+        <p className="chat__note">Instant answers here. For anything else, email me.</p>
       </section>
 
       <button type="button" className="chat__fab" data-chat-fab aria-expanded="false" aria-label="Ask Usama a question">

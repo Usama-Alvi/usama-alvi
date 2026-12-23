@@ -93,20 +93,6 @@
     "Data tables",
     "Plans and sign-up"
   ],
-  "results": [
-    {
-      "value": "4",
-      "label": "plans compared side by side"
-    },
-    {
-      "value": "2",
-      "label": "sign-up options"
-    },
-    {
-      "value": "4",
-      "label": "key screens shown"
-    }
-  ],
   "delivered": [
     "Dashboard UI design",
     "Plans and sign-up",
