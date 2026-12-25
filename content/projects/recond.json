@@ -1,0 +1,144 @@
+{
+  "title": "ReconRecond",
+  "summary": "A mobile app for running vehicle reconditioning across several workshop sites.",
+  "category": "Automotive",
+  "year": "2026",
+  "theme": "light",
+  "featured": false,
+  "order": 3.9,
+  "client": "ReconRecond",
+  "platform": "Mobile app",
+  "cover": "/projects/recond/cover.jpg",
+  "banner": "/projects/recond/banner.jpg",
+  "coverRatio": 1.6667,
+  "intro": "ReconRecond helps a company see every site, vehicle and job in one place. The owner, the site manager and the technician each get a home screen built around their own day.",
+  "layout": "story",
+  "story": [
+    {
+      "id": "about",
+      "label": "About the project",
+      "body": [
+        "A reconditioning business has many cars in the workshop at once, often across more than one site. The app keeps sites, vehicles and technicians in three simple lists.",
+        "Each card shows the few things people check most, with the next action right on it: call, invite, or open the jobs."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/recond/cuts.jpg",
+          "alt": "ReconRecond site, vehicle and technician lists",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "label": "The company dashboard",
+      "body": [
+        "Owners ask questions, not for charts. So many cards are titled with the question they answer, such as which stage slows jobs down or what hours work begins.",
+        "The numbers are split into tabs, and one filter switches between all sites and a single site."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/recond/screen-1.jpg",
+          "alt": "ReconRecond dashboard: overview, performance and analytics",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Revenue by site",
+        "Job status",
+        "Bottlenecks"
+      ]
+    },
+    {
+      "id": "setup",
+      "label": "Adding sites, people and jobs",
+      "body": [
+        "Long forms are hard on a phone, so they are split into short steps. The bar at the top shows where you are, and the main button stays at the bottom, close to your thumb."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/recond/screen-2.jpg",
+          "alt": "ReconRecond forms to add a site, a technician and a jobcard",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "label": "Working a jobcard",
+      "body": [
+        "A jobcard shows its status, technician, time and price together. Start, pause, block and complete are one tap away.",
+        "Blocking a job asks for a reason, and the log records what was done, when and by whom."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/recond/screen-3.jpg",
+          "alt": "ReconRecond jobcards, blocked job reason and job log",
+          "size": "wide",
+          "ratio": 1.6667
+        }
+      ],
+      "chips": [
+        "Jobcards",
+        "Job logs",
+        "Pause and block"
+      ]
+    },
+    {
+      "id": "roles",
+      "label": "A home screen for each role",
+      "body": [
+        "A technician opens the app to their own blocked, paused and active work. A site manager sees which vehicles are overdue, blocked or still waiting for someone.",
+        "Both screens put the problems first, so nothing sits unnoticed."
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "/projects/recond/screen-4.jpg",
+          "alt": "ReconRecond technician and site manager dashboards",
+          "size": "wide",
+          "ratio": 1.3333
+        }
+      ]
+    }
+  ],
+  "problem": "With many vehicles across several sites, it is hard to see which jobs are stuck and who is working on what.",
+  "solution": "One mobile app with a dashboard for each role, clear jobcards and a log of every job.",
+  "services": [
+    "Product design",
+    "Dashboard design",
+    "Mobile UI"
+  ],
+  "delivered": [
+    "Mobile UI design",
+    "Role based dashboards",
+    "Jobcard flow",
+    "Component library"
+  ],
+  "timeline": "2–3 months",
+  "phases": [
+    {
+      "name": "Sites, vehicles and technicians",
+      "weeks": 5,
+      "delivers": [
+        "List and form screens",
+        "Component library"
+      ]
+    },
+    {
+      "name": "Jobcards and dashboards",
+      "weeks": 5,
+      "delivers": [
+        "Jobcard flow",
+        "Role based dashboards"
+      ]
+    }
+  ]
+}
