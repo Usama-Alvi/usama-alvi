@@ -6373,3 +6373,18 @@ html.menu-open .chat { display: none; }
 .strip__spark { width: 0.8em; height: 0.8em; margin-inline: clamp(20px, 2.6vw, 40px); color: var(--accent); font-size: clamp(18px, 2vw, 30px); flex: none; }
 @keyframes strip-run { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .strip__track { animation: none; } }
+
+/* Hero: the hair only just meets the second headline line, so every word reads */
+@media (min-width: 901px) {
+  .mh__stage { height: calc(var(--h) - var(--top) - var(--fs) * 1.84); }
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+  .mh__stage { height: min(calc(var(--h) - var(--top) - var(--fs) * 1.84), 46vw); }
+}
+
+/* Hero body text: darker and a little larger */
+.mh__sub { color: var(--ink-2); font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; }
+.mh__social { color: var(--ink-2); }
+@media (max-width: 900px) {
+  .mh__stage { margin-top: calc(var(--fs) * 0.08); }
+}
