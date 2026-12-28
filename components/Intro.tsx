@@ -20,10 +20,10 @@ const PIECES = [
   { x: 120, y: -130, at: 0.46 }, // square
 ];
 
-const LOAD = 1200; // pieces join
-const FILL = 650; // colour rises inside the joined logo
-const HOLD = 800; // fill, then a short rest before the zoom
-const ZOOM = 1000; // fly through the mark
+const LOAD = 900; // pieces join
+const FILL = 450; // colour rises inside the joined logo
+const HOLD = 500; // fill, then a short rest before the zoom
+const ZOOM = 800; // fly through the mark
 
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const ease = (v: number) => v * v * v * (v * (v * 6 - 15) + 10); // slow start, slow landing
@@ -46,7 +46,16 @@ export default function Intro() {
     let t0 = 0;
     let raf = 0;
 
+    // tells the page to start its first reveals while the screen is still lifting
+    let lifted = false;
+    const lift = () => {
+      if (lifted) return;
+      lifted = true;
+      window.dispatchEvent(new Event("intro-lift"));
+    };
+
     const finish = () => {
+      lift();
       setGone(true);
       html.classList.remove("intro-on");
       try {
@@ -87,6 +96,7 @@ export default function Intro() {
       fill.current?.setAttribute("opacity", String(colour));
       if (root.current) root.current.style.opacity = String(1 - ease(clamp((z - 0.6) / 0.4)));
 
+      if (z >= 0.35) lift();
       if (z < 1) raf = requestAnimationFrame(tick);
       else finish();
     };

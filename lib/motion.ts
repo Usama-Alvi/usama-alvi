@@ -57,7 +57,7 @@ export function initMotion(): Cleanup {
   const vh0 = window.innerHeight;
 
   /* while the opening counter (components/Intro) is up, hold the first reveals until the screen lifts */
-  const introHold = !reduce && !html.classList.contains("no-intro") && document.querySelector(".intro") ? 5300 : 0;
+  const introHold = !reduce && !html.classList.contains("no-intro") && document.querySelector(".intro");
 
   $$("[data-reveal], [data-count]").forEach((el) => {
     const r = el.getBoundingClientRect();
@@ -67,7 +67,20 @@ export function initMotion(): Cleanup {
         requestAnimationFrame(() => io.observe(el));
         requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add("is-in")));
       };
-      if (introHold) setTimeout(go, introHold);
+      if (introHold) {
+        // the intro says when the screen lifts; the timer is only a safety net
+        const timer = setTimeout(release, 3000);
+        function release() {
+          clearTimeout(timer);
+          window.removeEventListener("intro-lift", release);
+          go();
+        }
+        window.addEventListener("intro-lift", release);
+        cleanups.push(() => {
+          clearTimeout(timer);
+          window.removeEventListener("intro-lift", release);
+        });
+      }
       else go();
       return;
     }
