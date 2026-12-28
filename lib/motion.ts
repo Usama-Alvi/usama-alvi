@@ -488,8 +488,11 @@ export function initMotion(): Cleanup {
         });
         on(row, "pointerleave", () => preview.classList.remove("is-visible"));
         on(row, "pointermove", (e: PointerEvent) => {
-          tx = e.clientX;
-          ty = e.clientY;
+          // follow the pointer, but never hang over the edge of the window
+          const hw = preview.offsetWidth / 2 + 12;
+          const hh = preview.offsetHeight / 2 + 12;
+          tx = clamp(e.clientX, hw, window.innerWidth - hw);
+          ty = clamp(e.clientY, hh, window.innerHeight - hh);
         });
       });
     }

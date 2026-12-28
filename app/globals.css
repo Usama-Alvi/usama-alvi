@@ -2543,10 +2543,11 @@ video {
   z-index: 40;
   left: 0;
   top: 0;
-  width: 340px;
-  aspect-ratio: 4 / 3;
-  margin: -127px 0 0 -170px;
-  border-radius: 20px;
+  /* same 5:3 shape as the thumbnails, so the whole screen shows */
+  width: 440px;
+  aspect-ratio: 5 / 3;
+  margin: -132px 0 0 -220px;
+  border-radius: 14px;
   overflow: hidden;
   pointer-events: none;
   opacity: 0;
