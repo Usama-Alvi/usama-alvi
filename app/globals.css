@@ -6389,8 +6389,8 @@ html.menu-open .chat { display: none; }
   .mh__stage { margin-top: calc(var(--fs) * 0.08); }
 }
 
-/* Hero: the banner settles quickly, so it can be read straight away */
-.js .mh__title .word > span { transition-duration: 0.8s; transition-delay: calc(var(--i) * 0.035s); }
-.js .mh__portrait[data-reveal="scale"] { transition-duration: 0.6s, 0.9s, 0.9s; transition-delay: 0s; }
+/* Hero: the banner settles at a medium pace */
+.js .mh__title .word > span { transition-duration: 0.95s; transition-delay: calc(var(--i) * 0.04s); }
+.js .mh__portrait[data-reveal="scale"] { transition-duration: 0.9s, 1.25s, 1.25s; transition-delay: 0.08s; }
 .js .mh__dock [data-reveal],
-.js .mh__social[data-reveal] { transition-duration: 0.6s; transition-delay: calc(var(--d, 0) * 0.35s); }
+.js .mh__social[data-reveal] { transition-duration: 0.75s; transition-delay: calc(var(--d, 0) * 0.65s); }

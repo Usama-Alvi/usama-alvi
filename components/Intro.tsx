@@ -20,10 +20,10 @@ const PIECES = [
   { x: 120, y: -130, at: 0.46 }, // square
 ];
 
-const LOAD = 900; // pieces join
-const FILL = 450; // colour rises inside the joined logo
-const HOLD = 500; // fill, then a short rest before the zoom
-const ZOOM = 800; // fly through the mark
+const LOAD = 1050; // pieces join
+const FILL = 550; // colour rises inside the joined logo
+const HOLD = 650; // fill, then a short rest before the zoom
+const ZOOM = 900; // fly through the mark
 
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const ease = (v: number) => v * v * v * (v * (v * 6 - 15) + 10); // slow start, slow landing
