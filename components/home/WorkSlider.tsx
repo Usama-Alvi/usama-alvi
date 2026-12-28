@@ -52,7 +52,7 @@ export default function WorkSlider({ projects }: { projects: Project[] }) {
     <div className="ws">
       <div className="ws__track" ref={track} onScroll={update} tabIndex={0} aria-label="Selected case studies">
         {projects.map((p, i) => (
-          <article key={p.slug} className={`ws__card scard--${p.theme ?? "light"}`} style={{ "--i": i } as CSSProperties}>
+          <article key={p.slug} className="ws__card scard--dark" style={{ "--i": i } as CSSProperties}>
             <Link href={`/work/${p.slug}`} className="ws__link" data-cursor="View case">
               <div className="ws__info">
                 <div className="scard__row">
@@ -60,7 +60,7 @@ export default function WorkSlider({ projects }: { projects: Project[] }) {
                     {pad(i + 1)}/{pad(projects.length)}
                   </span>
                   <span className="scard__cat">
-                    {p.category} · {p.platform}
+                    {p.category}
                   </span>
                 </div>
                 <div className="ws__mid">

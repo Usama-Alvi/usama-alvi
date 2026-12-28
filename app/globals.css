@@ -6394,3 +6394,9 @@ html.menu-open .chat { display: none; }
 .js .mh__portrait[data-reveal="scale"] { transition-duration: 0.9s, 1.25s, 1.25s; transition-delay: 0.08s; }
 .js .mh__dock [data-reveal],
 .js .mh__social[data-reveal] { transition-duration: 0.75s; transition-delay: calc(var(--d, 0) * 0.65s); }
+
+/* Selected work: each card stands clear of the dark section, and each screen clear of its card */
+.work .ws__card.scard--dark { background: #2a2a2c; border-color: rgba(255, 255, 255, 0.14); }
+.work .ws__img::before { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16); pointer-events: none; }
+.work .ws__card .scard__row, .work .ws__card .scard__row > * { opacity: 1; color: rgba(238, 240, 242, 0.68); }
+.work .ws__img { border-radius: 14px; }

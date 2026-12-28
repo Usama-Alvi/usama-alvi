@@ -149,5 +149,6 @@
   ],
   "layout": "story",
   "coverRatio": 1.7778,
-  "banner": "/projects/recognize-landing/banner.jpg"
+  "banner": "/projects/recognize-landing/banner.jpg",
+  "thumb": "/projects/recognize-landing/thumb.jpg"
 }
